@@ -1,0 +1,3614 @@
+{
+  "Y24CM079": {
+    "name": "Kakollu Geetha Charani",
+    "dept": "CSM",
+    "regd": "Y24CM079",
+    "certificate": "certs/Y24CM079.pdf"
+  },
+  "Y24CM118": {
+    "name": "Test",
+    "dept": "CSM",
+    "regd": "Y24CM118",
+    "certificate": "certs/Y24CM118.pdf"
+  },
+  "Y24CM093": {
+    "name": "Anjali Kommalapati",
+    "dept": "CSM",
+    "regd": "Y24CM093",
+    "certificate": "certs/Y24CM093.pdf"
+  },
+  "Y24CM129": {
+    "name": "Palakurthi Devi Sai Nikitha",
+    "dept": "CSM",
+    "regd": "Y24CM129",
+    "certificate": "certs/Y24CM129.pdf"
+  },
+  "Y24CM113": {
+    "name": "Shafia Farheen Mohammad",
+    "dept": "CSM",
+    "regd": "Y24CM113",
+    "certificate": "certs/Y24CM113.pdf"
+  },
+  "Y25CM006": {
+    "name": "Ganesh Chowdary",
+    "dept": "CSM",
+    "regd": "Y25CM006",
+    "certificate": "certs/Y25CM006.pdf"
+  },
+  "Y24CM052": {
+    "name": "Lakshmi Kranthi.Gaddam",
+    "dept": "CSM",
+    "regd": "Y24CM052",
+    "certificate": "certs/Y24CM052.pdf"
+  },
+  "Y24CM124": {
+    "name": "Nikil Simha",
+    "dept": "CSM",
+    "regd": "Y24CM124",
+    "certificate": "certs/Y24CM124.pdf"
+  },
+  "NGDHDFGXCN": {
+    "name": "Hgdxcfbxdb",
+    "dept": "HD",
+    "regd": "NGDHDFGXCN",
+    "certificate": "certs/NGDHDFGXCN.pdf"
+  },
+  "Y25CS060": {
+    "name": "Chilapareddy.Guna Sai Reddy",
+    "dept": "CSE",
+    "regd": "Y25CS060",
+    "certificate": "certs/Y25CS060.pdf"
+  },
+  "Y24CM182": {
+    "name": "Tummala Likhitha",
+    "dept": "CSM",
+    "regd": "Y24CM182",
+    "certificate": "certs/Y24CM182.pdf"
+  },
+  "Y24CM155": {
+    "name": "Charishma Shaik",
+    "dept": "CSM",
+    "regd": "Y24CM155",
+    "certificate": "certs/Y24CM155.pdf"
+  },
+  "Y23CM183": {
+    "name": "Varada Sai Sravani",
+    "dept": "CSM",
+    "regd": "Y23CM183",
+    "certificate": "certs/Y23CM183.pdf"
+  },
+  "Y25CS294": {
+    "name": "Pulivarthi Elijabeth",
+    "dept": "CSE",
+    "regd": "Y25CS294",
+    "certificate": "certs/Y25CS294.pdf"
+  },
+  "Y24CS243": {
+    "name": "Palaparthi Tejachandan",
+    "dept": "CSE",
+    "regd": "Y24CS243",
+    "certificate": "certs/Y24CS243.pdf"
+  },
+  "Y24CM141": {
+    "name": "Peyusha Hindu Pottoori",
+    "dept": "CSM",
+    "regd": "Y24CM141",
+    "certificate": "certs/Y24CM141.pdf"
+  },
+  "Y23CM071": {
+    "name": "Kannekanti Dharma Teja Chari",
+    "dept": "CSM",
+    "regd": "Y23CM071",
+    "certificate": "certs/Y23CM071.pdf"
+  },
+  "Y23CS069": {
+    "name": "Kodali Kamal Raghavendra Kumar",
+    "dept": "CSE",
+    "regd": "Y23CS069",
+    "certificate": "certs/Y23CS069.pdf"
+  },
+  "Y24IT061": {
+    "name": "Kari Gowtham Krishna",
+    "dept": "IT",
+    "regd": "Y24IT061",
+    "certificate": "certs/Y24IT061.pdf"
+  },
+  "Y24CS059": {
+    "name": "Sri Kavya Chowdam",
+    "dept": "CSE",
+    "regd": "Y24CS059",
+    "certificate": "certs/Y24CS059.pdf"
+  },
+  "Y24CO027": {
+    "name": "Manduri Preran Venkat",
+    "dept": "CSO",
+    "regd": "Y24CO027",
+    "certificate": "certs/Y24CO027.pdf"
+  },
+  "Y24CM111": {
+    "name": "Satya Hasitha Tejaswini",
+    "dept": "CSM",
+    "regd": "Y24CM111",
+    "certificate": "certs/Y24CM111.pdf"
+  },
+  "Y24CM048": {
+    "name": "Sri Lakshmi",
+    "dept": "CSM",
+    "regd": "Y24CM048",
+    "certificate": "certs/Y24CM048.pdf"
+  },
+  "Y23CS120": {
+    "name": "N.Pranathi Rishika",
+    "dept": "CSE",
+    "regd": "Y23CS120",
+    "certificate": "certs/Y23CS120.pdf"
+  },
+  "Y24CS294": {
+    "name": "Revtish Muthineni",
+    "dept": "CSE",
+    "regd": "Y24CS294",
+    "certificate": "certs/Y24CS294.pdf"
+  },
+  "Y25CS347": {
+    "name": "Syed Afreen",
+    "dept": "CSE",
+    "regd": "Y25CS347",
+    "certificate": "certs/Y25CS347.pdf"
+  },
+  "Y25CS101": {
+    "name": "Lakshmi Harshitha",
+    "dept": "CSE",
+    "regd": "Y25CS101",
+    "certificate": "certs/Y25CS101.pdf"
+  },
+  "Y24CM176": {
+    "name": "Tanikonda Raghu Harshith",
+    "dept": "CSM",
+    "regd": "Y24CM176",
+    "certificate": "certs/Y24CM176.pdf"
+  },
+  "Y24CS020": {
+    "name": "Anumolu Mani Kishore",
+    "dept": "CSE",
+    "regd": "Y24CS020",
+    "certificate": "certs/Y24CS020.pdf"
+  },
+  "Y24CS176": {
+    "name": "Kumba Mahesh",
+    "dept": "CSE",
+    "regd": "Y24CS176",
+    "certificate": "certs/Y24CS176.pdf"
+  },
+  "Y23CS150": {
+    "name": "Repala Shanmukha Sai Sandeep",
+    "dept": "CSE",
+    "regd": "Y23CS150",
+    "certificate": "certs/Y23CS150.pdf"
+  },
+  "Y24CM001": {
+    "name": "Achyutha Venkata Sai Guru Maniram",
+    "dept": "CSM",
+    "regd": "Y24CM001",
+    "certificate": "certs/Y24CM001.pdf"
+  },
+  "Y24CS143": {
+    "name": "Kasarabada Harika",
+    "dept": "CSE",
+    "regd": "Y24CS143",
+    "certificate": "certs/Y24CS143.pdf"
+  },
+  "Y24CB034": {
+    "name": "Vyshnavi Jyothika Maddi",
+    "dept": "CSBS",
+    "regd": "Y24CB034",
+    "certificate": "certs/Y24CB034.pdf"
+  },
+  "Y24CS022": {
+    "name": "Avanigadda Eswara Sree Datta Sai",
+    "dept": "CSE",
+    "regd": "Y24CS022",
+    "certificate": "certs/Y24CS022.pdf"
+  },
+  "Y24CD187": {
+    "name": "Sravani Veerla",
+    "dept": "CSD",
+    "regd": "Y24CD187",
+    "certificate": "certs/Y24CD187.pdf"
+  },
+  "L25CS374": {
+    "name": "Amruthapalli Tagore Sai",
+    "dept": "CSE",
+    "regd": "L25CS374",
+    "certificate": "certs/L25CS374.pdf"
+  },
+  "Y24IT091": {
+    "name": "Mangamuri Umesh Chandra",
+    "dept": "IT",
+    "regd": "Y24IT091",
+    "certificate": "certs/Y24IT091.pdf"
+  },
+  "Y24CD137": {
+    "name": "Kowsalya Peetha",
+    "dept": "CSD",
+    "regd": "Y24CD137",
+    "certificate": "certs/Y24CD137.pdf"
+  },
+  "Y24CM125": {
+    "name": "Nelluri Meghana",
+    "dept": "CSM",
+    "regd": "Y24CM125",
+    "certificate": "certs/Y24CM125.pdf"
+  },
+  "Y24CM180": {
+    "name": "T.Yaswanth Badri Nath",
+    "dept": "CSM",
+    "regd": "Y24CM180",
+    "certificate": "certs/Y24CM180.pdf"
+  },
+  "Y24CM092": {
+    "name": "K.Bhuvana",
+    "dept": "CSM",
+    "regd": "Y24CM092",
+    "certificate": "certs/Y24CM092.pdf"
+  },
+  "Y24CM117": {
+    "name": "Rishitha Nagandla",
+    "dept": "CSM",
+    "regd": "Y24CM117",
+    "certificate": "certs/Y24CM117.pdf"
+  },
+  "Y24CM186": {
+    "name": "Vadde Thanusri",
+    "dept": "CSM",
+    "regd": "Y24CM186",
+    "certificate": "certs/Y24CM186.pdf"
+  },
+  "Y24CM040": {
+    "name": "Ch. Bhanu",
+    "dept": "CSM",
+    "regd": "Y24CM040",
+    "certificate": "certs/Y24CM040.pdf"
+  },
+  "Y24IT135": {
+    "name": "Puvvada Balaji Chowdary",
+    "dept": "IT",
+    "regd": "Y24IT135",
+    "certificate": "certs/Y24IT135.pdf"
+  },
+  "L25CM202": {
+    "name": "Bhavirisetti Kartheek",
+    "dept": "CSM",
+    "regd": "L25CM202",
+    "certificate": "certs/L25CM202.pdf"
+  },
+  "L25CM204": {
+    "name": "Dasari Vani",
+    "dept": "CSM",
+    "regd": "L25CM204",
+    "certificate": "certs/L25CM204.pdf"
+  },
+  "Y25CS138": {
+    "name": "Sri Satya Harsha Kadali",
+    "dept": "CSE",
+    "regd": "Y25CS138",
+    "certificate": "certs/Y25CS138.pdf"
+  },
+  "Y24CM060": {
+    "name": "Gogisetti Anusha",
+    "dept": "CSM",
+    "regd": "Y24CM060",
+    "certificate": "certs/Y24CM060.pdf"
+  },
+  "Y24CB036": {
+    "name": "M.Mallika",
+    "dept": "CSBS",
+    "regd": "Y24CB036",
+    "certificate": "certs/Y24CB036.pdf"
+  },
+  "Y24CS051": {
+    "name": "Ch.V.L.Anjana Sathwika",
+    "dept": "CSE",
+    "regd": "Y24CS051",
+    "certificate": "certs/Y24CS051.pdf"
+  },
+  "Y24CM010": {
+    "name": "Andhavarapu Haribabu",
+    "dept": "CSM",
+    "regd": "Y24CM010",
+    "certificate": "certs/Y24CM010.pdf"
+  },
+  "Y24CM051": {
+    "name": "Etcherla Atchuta Rao",
+    "dept": "CSM",
+    "regd": "Y24CM051",
+    "certificate": "certs/Y24CM051.pdf"
+  },
+  "Y24CM027": {
+    "name": "Reddy Pujitha Buduri",
+    "dept": "CSM",
+    "regd": "Y24CM027",
+    "certificate": "certs/Y24CM027.pdf"
+  },
+  "Y24CM034": {
+    "name": "Lakshmi Naga Teja Chevuri",
+    "dept": "CSM",
+    "regd": "Y24CM034",
+    "certificate": "certs/Y24CM034.pdf"
+  },
+  "Y24CM050": {
+    "name": "Ede Naga Sri Nikhilesh",
+    "dept": "CSM",
+    "regd": "Y24CM050",
+    "certificate": "certs/Y24CM050.pdf"
+  },
+  "Y24CM017": {
+    "name": "Balagam Lokesh",
+    "dept": "CSM",
+    "regd": "Y24CM017",
+    "certificate": "certs/Y24CM017.pdf"
+  },
+  "Y24CM044": {
+    "name": "Darsi Yaswanth",
+    "dept": "CSM",
+    "regd": "Y24CM044",
+    "certificate": "certs/Y24CM044.pdf"
+  },
+  "Y24CM028": {
+    "name": "Vishnu Vardhan Reddy Busireddy",
+    "dept": "CSM",
+    "regd": "Y24CM028",
+    "certificate": "certs/Y24CM028.pdf"
+  },
+  "Y24CM067": {
+    "name": "Yuvaraj.G",
+    "dept": "CSM",
+    "regd": "Y24CM067",
+    "certificate": "certs/Y24CM067.pdf"
+  },
+  "L25CM208": {
+    "name": "Kokkirigadda Manoj Babu",
+    "dept": "CSM",
+    "regd": "L25CM208",
+    "certificate": "certs/L25CM208.pdf"
+  },
+  "Y24CM100": {
+    "name": "Nandini",
+    "dept": "CSM",
+    "regd": "Y24CM100",
+    "certificate": "certs/Y24CM100.pdf"
+  },
+  "Y24CM130": {
+    "name": "Ganesh Pallapu",
+    "dept": "CSM",
+    "regd": "Y24CM130",
+    "certificate": "certs/Y24CM130.pdf"
+  },
+  "Y24CM015": {
+    "name": "Avinash Eka",
+    "dept": "CSM",
+    "regd": "Y24CM015",
+    "certificate": "certs/Y24CM015.pdf"
+  },
+  "Y24CM043": {
+    "name": "Darsi Naveen",
+    "dept": "CSM",
+    "regd": "Y24CM043",
+    "certificate": "certs/Y24CM043.pdf"
+  },
+  "Y24CM164": {
+    "name": "Saumya Rani Behera",
+    "dept": "CSM",
+    "regd": "Y24CM164",
+    "certificate": "certs/Y24CM164.pdf"
+  },
+  "Y24CM126": {
+    "name": "N.Venkata Ganesh",
+    "dept": "CSM",
+    "regd": "Y24CM126",
+    "certificate": "certs/Y24CM126.pdf"
+  },
+  "L25CM206": {
+    "name": "Naga Lakshmi Garika",
+    "dept": "CSM",
+    "regd": "L25CM206",
+    "certificate": "certs/L25CM206.pdf"
+  },
+  "L25CM207": {
+    "name": "Kancharla Sai Swapna",
+    "dept": "CSM",
+    "regd": "L25CM207",
+    "certificate": "certs/L25CM207.pdf"
+  },
+  "L25CO067": {
+    "name": "Jeevan Vinay Kumar Kode",
+    "dept": "CSO",
+    "regd": "L25CO067",
+    "certificate": "certs/L25CO067.pdf"
+  },
+  "Y24CM069": {
+    "name": "Guntur Rajesh",
+    "dept": "CSM",
+    "regd": "Y24CM069",
+    "certificate": "certs/Y24CM069.pdf"
+  },
+  "Y24IT129": {
+    "name": "Polisetty Venkata Kowshik",
+    "dept": "IT",
+    "regd": "Y24IT129",
+    "certificate": "certs/Y24IT129.pdf"
+  },
+  "Y24CM115": {
+    "name": "M Veda Phani Rishi",
+    "dept": "CSM",
+    "regd": "Y24CM115",
+    "certificate": "certs/Y24CM115.pdf"
+  },
+  "Y24CM122": {
+    "name": "Nasika Pallavi",
+    "dept": "CSM",
+    "regd": "Y24CM122",
+    "certificate": "certs/Y24CM122.pdf"
+  },
+  "Y24IT121": {
+    "name": "P. Jani Apsar Basha",
+    "dept": "IT",
+    "regd": "Y24IT121",
+    "certificate": "certs/Y24IT121.pdf"
+  },
+  "Y24CM119": {
+    "name": "Nandepu Amulya",
+    "dept": "CSM",
+    "regd": "Y24CM119",
+    "certificate": "certs/Y24CM119.pdf"
+  },
+  "Y24CM127": {
+    "name": "P V Sumanth Reddy",
+    "dept": "CSM",
+    "regd": "Y24CM127",
+    "certificate": "certs/Y24CM127.pdf"
+  },
+  "Y24CM163": {
+    "name": "Ayaz Shaik",
+    "dept": "CSM",
+    "regd": "Y24CM163",
+    "certificate": "certs/Y24CM163.pdf"
+  },
+  "Y24C169": {
+    "name": "Sk.Sameullah",
+    "dept": "C",
+    "regd": "Y24C169",
+    "certificate": "certs/Y24C169.pdf"
+  },
+  "Y24IT137": {
+    "name": "Raja Abhinay Chalukya Chandika",
+    "dept": "IT",
+    "regd": "Y24IT137",
+    "certificate": "certs/Y24IT137.pdf"
+  },
+  "Y24CS019": {
+    "name": "Annavarapu Pragathi",
+    "dept": "CSE",
+    "regd": "Y24CS019",
+    "certificate": "certs/Y24CS019.pdf"
+  },
+  "Y24CB013": {
+    "name": "Desaraju Harshini",
+    "dept": "CSBS",
+    "regd": "Y24CB013",
+    "certificate": "certs/Y24CB013.pdf"
+  },
+  "Y24CB055": {
+    "name": "T Ram Shekar Reddy",
+    "dept": "CSBS",
+    "regd": "Y24CB055",
+    "certificate": "certs/Y24CB055.pdf"
+  },
+  "L25CM209": {
+    "name": "Kottapalli Sri Sai Kalyan Reddy",
+    "dept": "CSM",
+    "regd": "L25CM209",
+    "certificate": "certs/L25CM209.pdf"
+  },
+  "Y24CM068": {
+    "name": "Gunji Siva Kumar",
+    "dept": "CSM",
+    "regd": "Y24CM068",
+    "certificate": "certs/Y24CM068.pdf"
+  },
+  "Y24CO022": {
+    "name": "Jetti Lalith Kumar",
+    "dept": "CSO",
+    "regd": "Y24CO022",
+    "certificate": "certs/Y24CO022.pdf"
+  },
+  "Y24CM128": {
+    "name": "Swetha Pagidi",
+    "dept": "CSM",
+    "regd": "Y24CM128",
+    "certificate": "certs/Y24CM128.pdf"
+  },
+  "Y24IT165": {
+    "name": "Yaswanth",
+    "dept": "IT",
+    "regd": "Y24IT165",
+    "certificate": "certs/Y24IT165.pdf"
+  },
+  "Y24CS124": {
+    "name": "Kalyan Kalakonda",
+    "dept": "CSE",
+    "regd": "Y24CS124",
+    "certificate": "certs/Y24CS124.pdf"
+  },
+  "Y24CM190": {
+    "name": "Vallepu Gayathri",
+    "dept": "CSM",
+    "regd": "Y24CM190",
+    "certificate": "certs/Y24CM190.pdf"
+  },
+  "Y24CM076": {
+    "name": "Kandimalla Navya Sai Keerthana",
+    "dept": "CSM",
+    "regd": "Y24CM076",
+    "certificate": "certs/Y24CM076.pdf"
+  },
+  "Y24CS027": {
+    "name": "Adarsh Kumar Bandi",
+    "dept": "CSE",
+    "regd": "Y24CS027",
+    "certificate": "certs/Y24CS027.pdf"
+  },
+  "Y25CM012": {
+    "name": "Bandlamudi Sri Harsha",
+    "dept": "CSM",
+    "regd": "Y25CM012",
+    "certificate": "certs/Y25CM012.pdf"
+  },
+  "Y24CM193": {
+    "name": "Vennapravallika",
+    "dept": "CSM",
+    "regd": "Y24CM193",
+    "certificate": "certs/Y24CM193.pdf"
+  },
+  "Y24CM105": {
+    "name": "Maladi Gnana Lakshmi Deepika",
+    "dept": "CSM",
+    "regd": "Y24CM105",
+    "certificate": "certs/Y24CM105.pdf"
+  },
+  "Y24IT130": {
+    "name": "Potru Rajitha Sai",
+    "dept": "IT",
+    "regd": "Y24IT130",
+    "certificate": "certs/Y24IT130.pdf"
+  },
+  "Y24IT160": {
+    "name": "Tammana Anuhya",
+    "dept": "IT",
+    "regd": "Y24IT160",
+    "certificate": "certs/Y24IT160.pdf"
+  },
+  "Y24CD149": {
+    "name": "Kiran Kumar Rai",
+    "dept": "CSD",
+    "regd": "Y24CD149",
+    "certificate": "certs/Y24CD149.pdf"
+  },
+  "Y24CM131": {
+    "name": "Panga Sai Gayathri",
+    "dept": "CSM",
+    "regd": "Y24CM131",
+    "certificate": "certs/Y24CM131.pdf"
+  },
+  "Y25CS015": {
+    "name": "Ande Aneesh",
+    "dept": "CSE",
+    "regd": "Y25CS015",
+    "certificate": "certs/Y25CS015.pdf"
+  },
+  "Y24CS021": {
+    "name": "Arram Abhinay",
+    "dept": "CSE",
+    "regd": "Y24CS021",
+    "certificate": "certs/Y24CS021.pdf"
+  },
+  "Y24IT126": {
+    "name": "Pidathala Anjali",
+    "dept": "IT",
+    "regd": "Y24IT126",
+    "certificate": "certs/Y24IT126.pdf"
+  },
+  "Y24CD179": {
+    "name": "Thumma Venkata Durga Eswar",
+    "dept": "CSD",
+    "regd": "Y24CD179",
+    "certificate": "certs/Y24CD179.pdf"
+  },
+  "Y24IT173": {
+    "name": "Saisarath",
+    "dept": "IT",
+    "regd": "Y24IT173",
+    "certificate": "certs/Y24IT173.pdf"
+  },
+  "Y24IT132": {
+    "name": "Hasini",
+    "dept": "IT",
+    "regd": "Y24IT132",
+    "certificate": "certs/Y24IT132.pdf"
+  },
+  "Y24CM088": {
+    "name": "Reshma Kokkiligadda",
+    "dept": "CSM",
+    "regd": "Y24CM088",
+    "certificate": "certs/Y24CM088.pdf"
+  },
+  "Y24CB004": {
+    "name": "Anumolu Dharani",
+    "dept": "CSBS",
+    "regd": "Y24CB004",
+    "certificate": "certs/Y24CB004.pdf"
+  },
+  "Y24IT127": {
+    "name": "Meenakshi",
+    "dept": "IT",
+    "regd": "Y24IT127",
+    "certificate": "certs/Y24IT127.pdf"
+  },
+  "Y24IT169": {
+    "name": "Vallapaneni Bhumika",
+    "dept": "IT",
+    "regd": "Y24IT169",
+    "certificate": "certs/Y24IT169.pdf"
+  },
+  "Y24CS043": {
+    "name": "B Vamsi Krishna",
+    "dept": "CSE",
+    "regd": "Y24CS043",
+    "certificate": "certs/Y24CS043.pdf"
+  },
+  "Y24CD188": {
+    "name": "V.Harshavardhan Reddy",
+    "dept": "CSD",
+    "regd": "Y24CD188",
+    "certificate": "certs/Y24CD188.pdf"
+  },
+  "Y24IT139": {
+    "name": "Ramineni Varshitha",
+    "dept": "IT",
+    "regd": "Y24IT139",
+    "certificate": "certs/Y24IT139.pdf"
+  },
+  "Y24CB030": {
+    "name": "Kilari Keerthi",
+    "dept": "CSBS",
+    "regd": "Y24CB030",
+    "certificate": "certs/Y24CB030.pdf"
+  },
+  "L25IT192": {
+    "name": "Kaveri Nirupama",
+    "dept": "IT",
+    "regd": "L25IT192",
+    "certificate": "certs/L25IT192.pdf"
+  },
+  "Y24CS109": {
+    "name": "I Gokul Aditya",
+    "dept": "CSE",
+    "regd": "Y24CS109",
+    "certificate": "certs/Y24CS109.pdf"
+  },
+  "Y24IT120": {
+    "name": "Sahithi Sree.P",
+    "dept": "IT",
+    "regd": "Y24IT120",
+    "certificate": "certs/Y24IT120.pdf"
+  },
+  "Y24CB021": {
+    "name": "Gottemukkala Indira",
+    "dept": "CSBS",
+    "regd": "Y24CB021",
+    "certificate": "certs/Y24CB021.pdf"
+  },
+  "Y24CB003": {
+    "name": "Amathi Poojitha",
+    "dept": "CSBS",
+    "regd": "Y24CB003",
+    "certificate": "certs/Y24CB003.pdf"
+  },
+  "Y23CM084": {
+    "name": "Komaragiri Ritwik",
+    "dept": "CSM",
+    "regd": "Y23CM084",
+    "certificate": "certs/Y23CM084.pdf"
+  },
+  "Y23CM080": {
+    "name": "K Niteesh Madhav",
+    "dept": "CSM",
+    "regd": "Y23CM080",
+    "certificate": "certs/Y23CM080.pdf"
+  },
+  "L25CB067": {
+    "name": "Palakaluri Yuva Naga Priya",
+    "dept": "CSBS",
+    "regd": "L25CB067",
+    "certificate": "certs/L25CB067.pdf"
+  },
+  "Y24CB014": {
+    "name": "Devarakonda Lakshman Karthik",
+    "dept": "CSBS",
+    "regd": "Y24CB014",
+    "certificate": "certs/Y24CB014.pdf"
+  },
+  "Y24CM042": {
+    "name": "Ch.Anand Sai Venkat",
+    "dept": "CSM",
+    "regd": "Y24CM042",
+    "certificate": "certs/Y24CM042.pdf"
+  },
+  "L25CB063": {
+    "name": "Bachina Keerthana",
+    "dept": "CSBS",
+    "regd": "L25CB063",
+    "certificate": "certs/L25CB063.pdf"
+  },
+  "Y24CB022": {
+    "name": "G. Navya",
+    "dept": "CSBS",
+    "regd": "Y24CB022",
+    "certificate": "certs/Y24CB022.pdf"
+  },
+  "Y24IT089": {
+    "name": "Sumanth Mandava",
+    "dept": "IT",
+    "regd": "Y24IT089",
+    "certificate": "certs/Y24IT089.pdf"
+  },
+  "Y24IT087": {
+    "name": "Lakshmaiah",
+    "dept": "IT",
+    "regd": "Y24IT087",
+    "certificate": "certs/Y24IT087.pdf"
+  },
+  "Y25CM080": {
+    "name": "Kappala Praneeth",
+    "dept": "CSM",
+    "regd": "Y25CM080",
+    "certificate": "certs/Y25CM080.pdf"
+  },
+  "Y25CM073": {
+    "name": "Hemanth Kabala",
+    "dept": "CSM",
+    "regd": "Y25CM073",
+    "certificate": "certs/Y25CM073.pdf"
+  },
+  "Y25CM130": {
+    "name": "Ogoti Anurag",
+    "dept": "CSM",
+    "regd": "Y25CM130",
+    "certificate": "certs/Y25CM130.pdf"
+  },
+  "Y25CM124": {
+    "name": "Naidu Venkata Dinesh Kumar",
+    "dept": "CSM",
+    "regd": "Y25CM124",
+    "certificate": "certs/Y25CM124.pdf"
+  },
+  "Y25CM126": {
+    "name": "Nallabothula.Sarika",
+    "dept": "CSM",
+    "regd": "Y25CM126",
+    "certificate": "certs/Y25CM126.pdf"
+  },
+  "Y25CM097": {
+    "name": "Kommalapati Akhil Titus",
+    "dept": "CSM",
+    "regd": "Y25CM097",
+    "certificate": "certs/Y25CM097.pdf"
+  },
+  "Y25CM108": {
+    "name": "Kuna.Bharathi",
+    "dept": "CSM",
+    "regd": "Y25CM108",
+    "certificate": "certs/Y25CM108.pdf"
+  },
+  "Y25CM129": {
+    "name": "Nuthalapati Jayanth Sai",
+    "dept": "CSM",
+    "regd": "Y25CM129",
+    "certificate": "certs/Y25CM129.pdf"
+  },
+  "Y25CM109": {
+    "name": "Kurakula Spandana",
+    "dept": "CSM",
+    "regd": "Y25CM109",
+    "certificate": "certs/Y25CM109.pdf"
+  },
+  "Y23CS174": {
+    "name": "Tetala Naveen Mani Sankar Reddy",
+    "dept": "CSE",
+    "regd": "Y23CS174",
+    "certificate": "certs/Y23CS174.pdf"
+  },
+  "Y25CM074": {
+    "name": "Haseena",
+    "dept": "CSM",
+    "regd": "Y25CM074",
+    "certificate": "certs/Y25CM074.pdf"
+  },
+  "Y25CM070": {
+    "name": "Javvaji Jaswanth",
+    "dept": "CSM",
+    "regd": "Y25CM070",
+    "certificate": "certs/Y25CM070.pdf"
+  },
+  "Y25CM079": {
+    "name": "Kancharla.Satvika",
+    "dept": "CSM",
+    "regd": "Y25CM079",
+    "certificate": "certs/Y25CM079.pdf"
+  },
+  "Y25CM082": {
+    "name": "Karri Tejaswi",
+    "dept": "CSM",
+    "regd": "Y25CM082",
+    "certificate": "certs/Y25CM082.pdf"
+  },
+  "Y23CS042": {
+    "name": "D Pavana Krishna",
+    "dept": "CSE",
+    "regd": "Y23CS042",
+    "certificate": "certs/Y23CS042.pdf"
+  },
+  "Y25CM105": {
+    "name": "K Bhavana",
+    "dept": "CSM",
+    "regd": "Y25CM105",
+    "certificate": "certs/Y25CM105.pdf"
+  },
+  "Y25CM092": {
+    "name": "K.Lakshmi Lasya",
+    "dept": "CSM",
+    "regd": "Y25CM092",
+    "certificate": "certs/Y25CM092.pdf"
+  },
+  "Y25CM122": {
+    "name": "Mudavathu.Likhita",
+    "dept": "CSM",
+    "regd": "Y25CM122",
+    "certificate": "certs/Y25CM122.pdf"
+  },
+  "Y25CM090": {
+    "name": "Kavuri.Navya",
+    "dept": "CSM",
+    "regd": "Y25CM090",
+    "certificate": "certs/Y25CM090.pdf"
+  },
+  "Y25CM087": {
+    "name": "Katta Divya Sri",
+    "dept": "CSM",
+    "regd": "Y25CM087",
+    "certificate": "certs/Y25CM087.pdf"
+  },
+  "Y25CM104": {
+    "name": "Kothi Supriya",
+    "dept": "CSM",
+    "regd": "Y25CM104",
+    "certificate": "certs/Y25CM104.pdf"
+  },
+  "Y25CM099": {
+    "name": "Konudulachinmayi",
+    "dept": "CSM",
+    "regd": "Y25CM099",
+    "certificate": "certs/Y25CM099.pdf"
+  },
+  "Y25CM088": {
+    "name": "Sarankatta",
+    "dept": "CSM",
+    "regd": "Y25CM088",
+    "certificate": "certs/Y25CM088.pdf"
+  },
+  "Y25CM118": {
+    "name": "Manukonda Geetha Raj Manohar Naidu",
+    "dept": "CSM",
+    "regd": "Y25CM118",
+    "certificate": "certs/Y25CM118.pdf"
+  },
+  "Y23CS109": {
+    "name": "Miriyala Cindy Jane",
+    "dept": "CSE",
+    "regd": "Y23CS109",
+    "certificate": "certs/Y23CS109.pdf"
+  },
+  "Y25CM098": {
+    "name": "K.Nagamanikanta",
+    "dept": "CSM",
+    "regd": "Y25CM098",
+    "certificate": "certs/Y25CM098.pdf"
+  },
+  "Y25CM131": {
+    "name": "Padavala Mohana Siva Mahesh",
+    "dept": "CSM",
+    "regd": "Y25CM131",
+    "certificate": "certs/Y25CM131.pdf"
+  },
+  "Y25CM103": {
+    "name": "Vijendra Kotha",
+    "dept": "CSM",
+    "regd": "Y25CM103",
+    "certificate": "certs/Y25CM103.pdf"
+  },
+  "Y25CM076": {
+    "name": "Kalisetty Lokesh",
+    "dept": "CSM",
+    "regd": "Y25CM076",
+    "certificate": "certs/Y25CM076.pdf"
+  },
+  "CYBER SPARCLES": {
+    "name": "Maddi Lakshmi Pujitha",
+    "dept": "ER",
+    "regd": "CYBER SPARCLES",
+    "certificate": "certs/CYBER SPARCLES.pdf"
+  },
+  "Y25CM078": {
+    "name": "Kambhampati Ajaykumar",
+    "dept": "CSM",
+    "regd": "Y25CM078",
+    "certificate": "certs/Y25CM078.pdf"
+  },
+  "Y25CM075": {
+    "name": "Kakarlamudio Vikesh",
+    "dept": "CSM",
+    "regd": "Y25CM075",
+    "certificate": "certs/Y25CM075.pdf"
+  },
+  "Y25CM091": {
+    "name": "Revanth Kesani",
+    "dept": "CSM",
+    "regd": "Y25CM091",
+    "certificate": "certs/Y25CM091.pdf"
+  },
+  "Y25CM094": {
+    "name": "Karthik Kokkiligadda",
+    "dept": "CSM",
+    "regd": "Y25CM094",
+    "certificate": "certs/Y25CM094.pdf"
+  },
+  "Y23CS025": {
+    "name": "Cheedella Rahul Sai Sudheer",
+    "dept": "CSE",
+    "regd": "Y23CS025",
+    "certificate": "certs/Y23CS025.pdf"
+  },
+  "L24CM212": {
+    "name": "Shaik Hanishma",
+    "dept": "CSM",
+    "regd": "L24CM212",
+    "certificate": "certs/L24CM212.pdf"
+  },
+  "Y24CS003": {
+    "name": "Addanki Deepika",
+    "dept": "CSE",
+    "regd": "Y24CS003",
+    "certificate": "certs/Y24CS003.pdf"
+  },
+  "Y23CS125": {
+    "name": "N.Akshaya",
+    "dept": "CSE",
+    "regd": "Y23CS125",
+    "certificate": "certs/Y23CS125.pdf"
+  },
+  "Y23CM081": {
+    "name": "Kolasani Mahendra Krishna Prasad",
+    "dept": "CSM",
+    "regd": "Y23CM081",
+    "certificate": "certs/Y23CM081.pdf"
+  },
+  "Y23CN125": {
+    "name": "Padamata Hemanth Subhash",
+    "dept": "CN",
+    "regd": "Y23CN125",
+    "certificate": "certs/Y23CN125.pdf"
+  },
+  "Y24CS080": {
+    "name": "Edla Divyasri",
+    "dept": "CSE",
+    "regd": "Y24CS080",
+    "certificate": "certs/Y24CS080.pdf"
+  },
+  "Y24CS034": {
+    "name": "Bijjam Poshitha Sri",
+    "dept": "CSE",
+    "regd": "Y24CS034",
+    "certificate": "certs/Y24CS034.pdf"
+  },
+  "Y23CMO20": {
+    "name": "B.Kusuma Sita",
+    "dept": "CSM",
+    "regd": "Y23CMO20",
+    "certificate": "certs/Y23CMO20.pdf"
+  },
+  "Y23CM041": {
+    "name": "Gopi Nadh Dupati",
+    "dept": "CSM",
+    "regd": "Y23CM041",
+    "certificate": "certs/Y23CM041.pdf"
+  },
+  "Y23CS191": {
+    "name": "Viswanadhapalli Manikanta",
+    "dept": "CSE",
+    "regd": "Y23CS191",
+    "certificate": "certs/Y23CS191.pdf"
+  },
+  "Y23CS135": {
+    "name": "Penumaka Sharvani Shriya",
+    "dept": "CSE",
+    "regd": "Y23CS135",
+    "certificate": "certs/Y23CS135.pdf"
+  },
+  "Y23CS148": {
+    "name": "Thanusha Rasamsetty",
+    "dept": "CSE",
+    "regd": "Y23CS148",
+    "certificate": "certs/Y23CS148.pdf"
+  },
+  "Y23CM012": {
+    "name": "Asish Athota",
+    "dept": "CSM",
+    "regd": "Y23CM012",
+    "certificate": "certs/Y23CM012.pdf"
+  },
+  "Y23CO019": {
+    "name": "Kakarla Sai Vrk",
+    "dept": "CSO",
+    "regd": "Y23CO019",
+    "certificate": "certs/Y23CO019.pdf"
+  },
+  "Y23CS070": {
+    "name": "Kodavatiganti Venkatasivateja",
+    "dept": "CSE",
+    "regd": "Y23CS070",
+    "certificate": "certs/Y23CS070.pdf"
+  },
+  "Y24CM181": {
+    "name": "Tumma Anjani Kumar Reddy",
+    "dept": "CSM",
+    "regd": "Y24CM181",
+    "certificate": "certs/Y24CM181.pdf"
+  },
+  "Y23CS126": {
+    "name": "Akshay Padaga",
+    "dept": "CSE",
+    "regd": "Y23CS126",
+    "certificate": "certs/Y23CS126.pdf"
+  },
+  "Y24CM153": {
+    "name": "Rayudu Raja Narasimha Naidu",
+    "dept": "CSM",
+    "regd": "Y24CM153",
+    "certificate": "certs/Y24CM153.pdf"
+  },
+  "Y24CM161": {
+    "name": "Shaik Abdul Rahaman",
+    "dept": "CSM",
+    "regd": "Y24CM161",
+    "certificate": "certs/Y24CM161.pdf"
+  },
+  "Y24CM045": {
+    "name": "Dasari Santhosh",
+    "dept": "CSM",
+    "regd": "Y24CM045",
+    "certificate": "certs/Y24CM045.pdf"
+  },
+  "Y23CS068": {
+    "name": "Pandu Karnati",
+    "dept": "CSE",
+    "regd": "Y23CS068",
+    "certificate": "certs/Y23CS068.pdf"
+  },
+  "Y23CS089": {
+    "name": "Madala Geethika Chowdary",
+    "dept": "CSE",
+    "regd": "Y23CS089",
+    "certificate": "certs/Y23CS089.pdf"
+  },
+  "Y23CS093": {
+    "name": "Mahamkali  Sathvika",
+    "dept": "CSE",
+    "regd": "Y23CS093",
+    "certificate": "certs/Y23CS093.pdf"
+  },
+  "Y23CS124": {
+    "name": "Nimmala Ajaykumar",
+    "dept": "CSE",
+    "regd": "Y23CS124",
+    "certificate": "certs/Y23CS124.pdf"
+  },
+  "Y24CM022": {
+    "name": "Manikanta Bandla",
+    "dept": "CSM",
+    "regd": "Y24CM022",
+    "certificate": "certs/Y24CM022.pdf"
+  },
+  "Y24CM138": {
+    "name": "Peravali Chanakya Veera",
+    "dept": "CSM",
+    "regd": "Y24CM138",
+    "certificate": "certs/Y24CM138.pdf"
+  },
+  "L24CS212": {
+    "name": "Lavanya Rachabattuni",
+    "dept": "CSE",
+    "regd": "L24CS212",
+    "certificate": "certs/L24CS212.pdf"
+  },
+  "Y23CS067": {
+    "name": "Kanumarlapudi Deepthi",
+    "dept": "CSE",
+    "regd": "Y23CS067",
+    "certificate": "certs/Y23CS067.pdf"
+  },
+  "Y24CM055": {
+    "name": "Karthik Gali",
+    "dept": "CSM",
+    "regd": "Y24CM055",
+    "certificate": "certs/Y24CM055.pdf"
+  },
+  "Y23CS117": {
+    "name": "Nalam Beema Satya Sai",
+    "dept": "CSE",
+    "regd": "Y23CS117",
+    "certificate": "certs/Y23CS117.pdf"
+  },
+  "Y23CS086": {
+    "name": "Lavu Venkata Sai",
+    "dept": "CSE",
+    "regd": "Y23CS086",
+    "certificate": "certs/Y23CS086.pdf"
+  },
+  "Y23CS081": {
+    "name": "Brahmani",
+    "dept": "CSE",
+    "regd": "Y23CS081",
+    "certificate": "certs/Y23CS081.pdf"
+  },
+  "Y24CM144": {
+    "name": "Polisetty Vignesh",
+    "dept": "CSM",
+    "regd": "Y24CM144",
+    "certificate": "certs/Y24CM144.pdf"
+  },
+  "L24CS200": {
+    "name": "Chelluboina Srinivas Manikanta",
+    "dept": "CSE",
+    "regd": "L24CS200",
+    "certificate": "certs/L24CS200.pdf"
+  },
+  "Y23CS004": {
+    "name": "A.Akhila Sai",
+    "dept": "CSE",
+    "regd": "Y23CS004",
+    "certificate": "certs/Y23CS004.pdf"
+  },
+  "Y23CM116": {
+    "name": "Shivaraj",
+    "dept": "CSM",
+    "regd": "Y23CM116",
+    "certificate": "certs/Y23CM116.pdf"
+  },
+  "Y23CM009": {
+    "name": "Allu Meghana",
+    "dept": "CSM",
+    "regd": "Y23CM009",
+    "certificate": "certs/Y23CM009.pdf"
+  },
+  "Y23CS009": {
+    "name": "Aravapalli Naga Lahari",
+    "dept": "CSE",
+    "regd": "Y23CS009",
+    "certificate": "certs/Y23CS009.pdf"
+  },
+  "L24CS210": {
+    "name": "Muthakani Likihita",
+    "dept": "CSE",
+    "regd": "L24CS210",
+    "certificate": "certs/L24CS210.pdf"
+  },
+  "Y23CS032": {
+    "name": "Chittaluri Raghava",
+    "dept": "CSE",
+    "regd": "Y23CS032",
+    "certificate": "certs/Y23CS032.pdf"
+  },
+  "Y23CM113": {
+    "name": "Nadendla Balasai Pavan",
+    "dept": "CSM",
+    "regd": "Y23CM113",
+    "certificate": "certs/Y23CM113.pdf"
+  },
+  "Y23CM013": {
+    "name": "Srija Avula",
+    "dept": "CSM",
+    "regd": "Y23CM013",
+    "certificate": "certs/Y23CM013.pdf"
+  },
+  "Y23CM076": {
+    "name": "Deepak Narayana Katuru",
+    "dept": "CSM",
+    "regd": "Y23CM076",
+    "certificate": "certs/Y23CM076.pdf"
+  },
+  "Y23CM010": {
+    "name": "Annamneni Manvitha Lakshmi",
+    "dept": "CSM",
+    "regd": "Y23CM010",
+    "certificate": "certs/Y23CM010.pdf"
+  },
+  "Y23CM078": {
+    "name": "Kavuri Rambabu",
+    "dept": "CSM",
+    "regd": "Y23CM078",
+    "certificate": "certs/Y23CM078.pdf"
+  },
+  "Y23CM147": {
+    "name": "Harsha Priya Putta",
+    "dept": "CSM",
+    "regd": "Y23CM147",
+    "certificate": "certs/Y23CM147.pdf"
+  },
+  "Y24CM197": {
+    "name": "Yarlagadda Thoran Sri Sai",
+    "dept": "CSM",
+    "regd": "Y24CM197",
+    "certificate": "certs/Y24CM197.pdf"
+  },
+  "Y23CM122": {
+    "name": "Nettam Sravya",
+    "dept": "CSM",
+    "regd": "Y23CM122",
+    "certificate": "certs/Y23CM122.pdf"
+  },
+  "Y23CM024": {
+    "name": "Challa Venkateswara Rao",
+    "dept": "CSM",
+    "regd": "Y23CM024",
+    "certificate": "certs/Y23CM024.pdf"
+  },
+  "Y23CM086": {
+    "name": "Kornipati Pavani",
+    "dept": "CSM",
+    "regd": "Y23CM086",
+    "certificate": "certs/Y23CM086.pdf"
+  },
+  "Y23CM131": {
+    "name": "Paruchuri Madhulla Sree",
+    "dept": "CSM",
+    "regd": "Y23CM131",
+    "certificate": "certs/Y23CM131.pdf"
+  },
+  "Y24CM189": {
+    "name": "Vallapuneni Anjibabu",
+    "dept": "CSM",
+    "regd": "Y24CM189",
+    "certificate": "certs/Y24CM189.pdf"
+  },
+  "Y24CM162": {
+    "name": "Shaik.Anjum",
+    "dept": "CSM",
+    "regd": "Y24CM162",
+    "certificate": "certs/Y24CM162.pdf"
+  },
+  "Y23CM102": {
+    "name": "Mandapati Layanvita",
+    "dept": "CSM",
+    "regd": "Y23CM102",
+    "certificate": "certs/Y23CM102.pdf"
+  },
+  "Y24CM168": {
+    "name": "Shaik Nasirunnisa Begum",
+    "dept": "CSM",
+    "regd": "Y24CM168",
+    "certificate": "certs/Y24CM168.pdf"
+  },
+  "Y24CM167": {
+    "name": "Shaik Khasim Sharif",
+    "dept": "CSM",
+    "regd": "Y24CM167",
+    "certificate": "certs/Y24CM167.pdf"
+  },
+  "Y24CM173": {
+    "name": "Sukamanchi Niranjan",
+    "dept": "CSM",
+    "regd": "Y24CM173",
+    "certificate": "certs/Y24CM173.pdf"
+  },
+  "Y24CM170": {
+    "name": "Siddela Rishitha Sharon",
+    "dept": "CSM",
+    "regd": "Y24CM170",
+    "certificate": "certs/Y24CM170.pdf"
+  },
+  "Y24CM139": {
+    "name": "Peravali.Rishita",
+    "dept": "CSM",
+    "regd": "Y24CM139",
+    "certificate": "certs/Y24CM139.pdf"
+  },
+  "Y24CM179": {
+    "name": "Thiruvalluri Meghanath",
+    "dept": "CSM",
+    "regd": "Y24CM179",
+    "certificate": "certs/Y24CM179.pdf"
+  },
+  "Y23CM011": {
+    "name": "Athinti Navyasri",
+    "dept": "CSM",
+    "regd": "Y23CM011",
+    "certificate": "certs/Y23CM011.pdf"
+  },
+  "Y24CM137": {
+    "name": "Pemmasani Srinivasarao",
+    "dept": "CSM",
+    "regd": "Y24CM137",
+    "certificate": "certs/Y24CM137.pdf"
+  },
+  "9652410543": {
+    "name": "Podila Gayathri",
+    "dept": "24",
+    "regd": "9652410543",
+    "certificate": "certs/9652410543.pdf"
+  },
+  "Y23CM015": {
+    "name": "Amrutha Bachina",
+    "dept": "CSM",
+    "regd": "Y23CM015",
+    "certificate": "certs/Y23CM015.pdf"
+  },
+  "L25CM211": {
+    "name": "Md. Sumaira Anjum",
+    "dept": "CSM",
+    "regd": "L25CM211",
+    "certificate": "certs/L25CM211.pdf"
+  },
+  "Y24CM140": {
+    "name": "Prem Perikala",
+    "dept": "CSM",
+    "regd": "Y24CM140",
+    "certificate": "certs/Y24CM140.pdf"
+  },
+  "L25CM212": {
+    "name": "Nagendla Bhargavi",
+    "dept": "CSM",
+    "regd": "L25CM212",
+    "certificate": "certs/L25CM212.pdf"
+  },
+  "Y23CM132": {
+    "name": "P.Vamsi Krishna",
+    "dept": "CSM",
+    "regd": "Y23CM132",
+    "certificate": "certs/Y23CM132.pdf"
+  },
+  "Y24CD099": {
+    "name": "Gayathri K",
+    "dept": "CSD",
+    "regd": "Y24CD099",
+    "certificate": "certs/Y24CD099.pdf"
+  },
+  "L25CM216": {
+    "name": "Chandrasekhar",
+    "dept": "CSM",
+    "regd": "L25CM216",
+    "certificate": "certs/L25CM216.pdf"
+  },
+  "Y24CM145": {
+    "name": "Ponduri Akshith Sai",
+    "dept": "CSM",
+    "regd": "Y24CM145",
+    "certificate": "certs/Y24CM145.pdf"
+  },
+  "Y23CS083": {
+    "name": "Koya Tanuja",
+    "dept": "CSE",
+    "regd": "Y23CS083",
+    "certificate": "certs/Y23CS083.pdf"
+  },
+  "Y24CM136": {
+    "name": "P Rajasekhar Reddy",
+    "dept": "CSM",
+    "regd": "Y24CM136",
+    "certificate": "certs/Y24CM136.pdf"
+  },
+  "Y23CS077": {
+    "name": "Korabandi Srija",
+    "dept": "CSE",
+    "regd": "Y23CS077",
+    "certificate": "certs/Y23CS077.pdf"
+  },
+  "Y25CM147": {
+    "name": "Manoj Kumar Pokuri",
+    "dept": "CSM",
+    "regd": "Y25CM147",
+    "certificate": "certs/Y25CM147.pdf"
+  },
+  "Y25CM198": {
+    "name": "Yeluri Sravya Lekha",
+    "dept": "CSM",
+    "regd": "Y25CM198",
+    "certificate": "certs/Y25CM198.pdf"
+  },
+  "Y24CM151": {
+    "name": "Ratti Lohith Datta",
+    "dept": "CSM",
+    "regd": "Y24CM151",
+    "certificate": "certs/Y24CM151.pdf"
+  },
+  "Y25CM144": {
+    "name": "Peram Sriveni",
+    "dept": "CSM",
+    "regd": "Y25CM144",
+    "certificate": "certs/Y25CM144.pdf"
+  },
+  "Y25CM166": {
+    "name": "Imran",
+    "dept": "CSM",
+    "regd": "Y25CM166",
+    "certificate": "certs/Y25CM166.pdf"
+  },
+  "Y25CM145": {
+    "name": "Subhash",
+    "dept": "CSM",
+    "regd": "Y25CM145",
+    "certificate": "certs/Y25CM145.pdf"
+  },
+  "Y25CM171": {
+    "name": "Shaik Neelofar",
+    "dept": "CSM",
+    "regd": "Y25CM171",
+    "certificate": "certs/Y25CM171.pdf"
+  },
+  "Y25CM146": {
+    "name": "Vyshnavi Perina",
+    "dept": "CSM",
+    "regd": "Y25CM146",
+    "certificate": "certs/Y25CM146.pdf"
+  },
+  "Y25CM168": {
+    "name": "Shaik Mahaboob Johny",
+    "dept": "CSM",
+    "regd": "Y25CM168",
+    "certificate": "certs/Y25CM168.pdf"
+  },
+  "Y25CM160": {
+    "name": "Sahasra Saripudi",
+    "dept": "CSM",
+    "regd": "Y25CM160",
+    "certificate": "certs/Y25CM160.pdf"
+  },
+  "Y25CM164": {
+    "name": "Shaik.Dilshad",
+    "dept": "CSM",
+    "regd": "Y25CM164",
+    "certificate": "certs/Y25CM164.pdf"
+  },
+  "Y25CM181": {
+    "name": "Talluri Sravya Chowdary",
+    "dept": "CSM",
+    "regd": "Y25CM181",
+    "certificate": "certs/Y25CM181.pdf"
+  },
+  "Y25CM140": {
+    "name": "Suhasini Pattapu",
+    "dept": "CSM",
+    "regd": "Y25CM140",
+    "certificate": "certs/Y25CM140.pdf"
+  },
+  "Y25CM139": {
+    "name": "Patnapu Praveen Kumar",
+    "dept": "CSM",
+    "regd": "Y25CM139",
+    "certificate": "certs/Y25CM139.pdf"
+  },
+  "Y25CM170": {
+    "name": "Shaik Moin Sami",
+    "dept": "CSM",
+    "regd": "Y25CM170",
+    "certificate": "certs/Y25CM170.pdf"
+  },
+  "Y25CM157": {
+    "name": "Lakshmi Priya .Ravuri",
+    "dept": "CSM",
+    "regd": "Y25CM157",
+    "certificate": "certs/Y25CM157.pdf"
+  },
+  "Y25CM137": {
+    "name": "Pamulapati Lakshmi Akhila",
+    "dept": "CSM",
+    "regd": "Y25CM137",
+    "certificate": "certs/Y25CM137.pdf"
+  },
+  "Y25CM156": {
+    "name": "Ravi Lakshmi Gayathri",
+    "dept": "CSM",
+    "regd": "Y25CM156",
+    "certificate": "certs/Y25CM156.pdf"
+  },
+  "Y25CM153": {
+    "name": "Putta Deepika",
+    "dept": "CSM",
+    "regd": "Y25CM153",
+    "certificate": "certs/Y25CM153.pdf"
+  },
+  "Y24CM146": {
+    "name": "Ponduri Divya Harishita",
+    "dept": "CSM",
+    "regd": "Y24CM146",
+    "certificate": "certs/Y24CM146.pdf"
+  },
+  "Y25CM190": {
+    "name": "Vidya Banka",
+    "dept": "CSM",
+    "regd": "Y25CM190",
+    "certificate": "certs/Y25CM190.pdf"
+  },
+  "Y24CM053": {
+    "name": "Mani Teja.Gaduputi",
+    "dept": "CSM",
+    "regd": "Y24CM053",
+    "certificate": "certs/Y24CM053.pdf"
+  },
+  "Y24CM047": {
+    "name": "Dontha Chandu",
+    "dept": "CSM",
+    "regd": "Y24CM047",
+    "certificate": "certs/Y24CM047.pdf"
+  },
+  "Y24CM020": {
+    "name": "Bandi Rakesh",
+    "dept": "CSM",
+    "regd": "Y24CM020",
+    "certificate": "certs/Y24CM020.pdf"
+  },
+  "Y24CO014": {
+    "name": "Sathwika Divi",
+    "dept": "CSO",
+    "regd": "Y24CO014",
+    "certificate": "certs/Y24CO014.pdf"
+  },
+  "Y24CO001": {
+    "name": "Anagani Lakshmi Lavanya",
+    "dept": "CSO",
+    "regd": "Y24CO001",
+    "certificate": "certs/Y24CO001.pdf"
+  },
+  "L25CM203": {
+    "name": "Chinnapogu Gopi",
+    "dept": "CSM",
+    "regd": "L25CM203",
+    "certificate": "certs/L25CM203.pdf"
+  },
+  "Y24CD082": {
+    "name": "Poojitha Kandra",
+    "dept": "CSD",
+    "regd": "Y24CD082",
+    "certificate": "certs/Y24CD082.pdf"
+  },
+  "Y25CS234": {
+    "name": "Muppuri Bhargav",
+    "dept": "CSE",
+    "regd": "Y25CS234",
+    "certificate": "certs/Y25CS234.pdf"
+  },
+  "Y25CS222": {
+    "name": "Mohammad Abrar Khan",
+    "dept": "CSE",
+    "regd": "Y25CS222",
+    "certificate": "certs/Y25CS222.pdf"
+  },
+  "Y25CS251": {
+    "name": "Nandam Naga Deva Harsha",
+    "dept": "CSE",
+    "regd": "Y25CS251",
+    "certificate": "certs/Y25CS251.pdf"
+  },
+  "Y25CS243": {
+    "name": "Nagalla Dinesh",
+    "dept": "CSE",
+    "regd": "Y25CS243",
+    "certificate": "certs/Y25CS243.pdf"
+  },
+  "Y25CS212": {
+    "name": "Maram Vamsi Krishna",
+    "dept": "CSE",
+    "regd": "Y25CS212",
+    "certificate": "certs/Y25CS212.pdf"
+  },
+  "Y25CS219": {
+    "name": "Miriyala Srinivas",
+    "dept": "CSE",
+    "regd": "Y25CS219",
+    "certificate": "certs/Y25CS219.pdf"
+  },
+  "Y25CS254": {
+    "name": "Napperla Dharma",
+    "dept": "CSE",
+    "regd": "Y25CS254",
+    "certificate": "certs/Y25CS254.pdf"
+  },
+  "Y25CS241": {
+    "name": "Myneni Akhil",
+    "dept": "CSE",
+    "regd": "Y25CS241",
+    "certificate": "certs/Y25CS241.pdf"
+  },
+  "Y25CS255": {
+    "name": "Narendra Manoj",
+    "dept": "CSE",
+    "regd": "Y25CS255",
+    "certificate": "certs/Y25CS255.pdf"
+  },
+  "L25CS390": {
+    "name": "Naveen Chandu Emineni",
+    "dept": "CSE",
+    "regd": "L25CS390",
+    "certificate": "certs/L25CS390.pdf"
+  },
+  "Y24CD194": {
+    "name": "Y.Gayathri Pravallika",
+    "dept": "CSD",
+    "regd": "Y24CD194",
+    "certificate": "certs/Y24CD194.pdf"
+  },
+  "Y25CM024": {
+    "name": "Bolisetty Sri Naga Sai Krishna",
+    "dept": "CSM",
+    "regd": "Y25CM024",
+    "certificate": "certs/Y25CM024.pdf"
+  },
+  "Y25CM002": {
+    "name": "Thanvitha",
+    "dept": "CSM",
+    "regd": "Y25CM002",
+    "certificate": "certs/Y25CM002.pdf"
+  },
+  "Y25CM036": {
+    "name": "Siva",
+    "dept": "CSM",
+    "regd": "Y25CM036",
+    "certificate": "certs/Y25CM036.pdf"
+  },
+  "Y25CM066": {
+    "name": "Jagannadham Subhash",
+    "dept": "CSM",
+    "regd": "Y25CM066",
+    "certificate": "certs/Y25CM066.pdf"
+  },
+  "Y25CM039": {
+    "name": "Ch Tanu Sri Ravi",
+    "dept": "CSM",
+    "regd": "Y25CM039",
+    "certificate": "certs/Y25CM039.pdf"
+  },
+  "Y25CM001": {
+    "name": "Alapana Mahalaxmi",
+    "dept": "CSM",
+    "regd": "Y25CM001",
+    "certificate": "certs/Y25CM001.pdf"
+  },
+  "Y25CM059": {
+    "name": "Ramya Sri",
+    "dept": "CSM",
+    "regd": "Y25CM059",
+    "certificate": "certs/Y25CM059.pdf"
+  },
+  "DHARMESH": {
+    "name": "Dharmesh",
+    "dept": "RM",
+    "regd": "DHARMESH",
+    "certificate": "certs/DHARMESH.pdf"
+  },
+  "Y25CM055": {
+    "name": "Gantyada Ravi Kiran",
+    "dept": "CSM",
+    "regd": "Y25CM055",
+    "certificate": "certs/Y25CM055.pdf"
+  },
+  "Y25CM034": {
+    "name": "Chillapalli Sathish",
+    "dept": "CSM",
+    "regd": "Y25CM034",
+    "certificate": "certs/Y25CM034.pdf"
+  },
+  "Y25CM062": {
+    "name": "Gurram Venkata Ramu",
+    "dept": "CSM",
+    "regd": "Y25CM062",
+    "certificate": "certs/Y25CM062.pdf"
+  },
+  "Y25CM031": {
+    "name": "Cherukuri.Meghanadh",
+    "dept": "CSM",
+    "regd": "Y25CM031",
+    "certificate": "certs/Y25CM031.pdf"
+  },
+  "Y25CM043": {
+    "name": "Jayadeep",
+    "dept": "CSM",
+    "regd": "Y25CM043",
+    "certificate": "certs/Y25CM043.pdf"
+  },
+  "Y25CM048": {
+    "name": "Diyya Prasanth",
+    "dept": "CSM",
+    "regd": "Y25CM048",
+    "certificate": "certs/Y25CM048.pdf"
+  },
+  "Y25CM033": {
+    "name": "Cheturi Deva Harshini",
+    "dept": "CSM",
+    "regd": "Y25CM033",
+    "certificate": "certs/Y25CM033.pdf"
+  },
+  "Y25CM042": {
+    "name": "Bhavishya Daggubati",
+    "dept": "CSM",
+    "regd": "Y25CM042",
+    "certificate": "certs/Y25CM042.pdf"
+  },
+  "Y25CM054": {
+    "name": "Ganji  Teja Siva Sairam",
+    "dept": "CSM",
+    "regd": "Y25CM054",
+    "certificate": "certs/Y25CM054.pdf"
+  },
+  "Y25CM025": {
+    "name": "Jasvanth Bolla",
+    "dept": "CSM",
+    "regd": "Y25CM025",
+    "certificate": "certs/Y25CM025.pdf"
+  },
+  "Y25CM037": {
+    "name": "Chirala Teja Gopi",
+    "dept": "CSM",
+    "regd": "Y25CM037",
+    "certificate": "certs/Y25CM037.pdf"
+  },
+  "Y25CM018": {
+    "name": "B.Manasvi",
+    "dept": "CSM",
+    "regd": "Y25CM018",
+    "certificate": "certs/Y25CM018.pdf"
+  },
+  "Y25CM045": {
+    "name": "Devakikrishna Yenumula",
+    "dept": "CSM",
+    "regd": "Y25CM045",
+    "certificate": "certs/Y25CM045.pdf"
+  },
+  "Y25CM060": {
+    "name": "Guntupalli Yasaswini",
+    "dept": "CSM",
+    "regd": "Y25CM060",
+    "certificate": "certs/Y25CM060.pdf"
+  },
+  "Y25CM040": {
+    "name": "Coneri Harry Mario Reddy",
+    "dept": "CSM",
+    "regd": "Y25CM040",
+    "certificate": "certs/Y25CM040.pdf"
+  },
+  "Y25CM041": {
+    "name": "Sai Chandana",
+    "dept": "CSM",
+    "regd": "Y25CM041",
+    "certificate": "certs/Y25CM041.pdf"
+  },
+  "Y25CM014": {
+    "name": "Bapathi Charan Kumar Reddy",
+    "dept": "CSM",
+    "regd": "Y25CM014",
+    "certificate": "certs/Y25CM014.pdf"
+  },
+  "Y25CM021": {
+    "name": "Tarak",
+    "dept": "CSM",
+    "regd": "Y25CM021",
+    "certificate": "certs/Y25CM021.pdf"
+  },
+  "Y25CM017": {
+    "name": "Bezawada Durga Narasimha Raju",
+    "dept": "CSM",
+    "regd": "Y25CM017",
+    "certificate": "certs/Y25CM017.pdf"
+  },
+  "Y25CM029": {
+    "name": "Lakshmi Pallavi",
+    "dept": "CSM",
+    "regd": "Y25CM029",
+    "certificate": "certs/Y25CM029.pdf"
+  },
+  "L25CM213": {
+    "name": "Aravind",
+    "dept": "CSM",
+    "regd": "L25CM213",
+    "certificate": "certs/L25CM213.pdf"
+  },
+  "L25CM-212": {
+    "name": "Ram",
+    "dept": "CSM",
+    "regd": "L25CM-212",
+    "certificate": "certs/L25CM-212.pdf"
+  },
+  "Y24CM014": {
+    "name": "Yasaswini Athota",
+    "dept": "CSM",
+    "regd": "Y24CM014",
+    "certificate": "certs/Y24CM014.pdf"
+  },
+  "Y24CM1111": {
+    "name": "Lakshmi Kalyani Vasuki",
+    "dept": "CSM",
+    "regd": "Y24CM1111",
+    "certificate": "certs/Y24CM1111.pdf"
+  },
+  "Y24CM002": {
+    "name": "A.Dedeepya",
+    "dept": "CSM",
+    "regd": "Y24CM002",
+    "certificate": "certs/Y24CM002.pdf"
+  },
+  "Y24CM110": {
+    "name": "Mareedu Aswitha",
+    "dept": "CSM",
+    "regd": "Y24CM110",
+    "certificate": "certs/Y24CM110.pdf"
+  },
+  "Y24CM086": {
+    "name": "Kocherla Chandana",
+    "dept": "CSM",
+    "regd": "Y24CM086",
+    "certificate": "certs/Y24CM086.pdf"
+  },
+  "Y24CM082": {
+    "name": "Sanjitha Kancharagunta",
+    "dept": "CSM",
+    "regd": "Y24CM082",
+    "certificate": "certs/Y24CM082.pdf"
+  },
+  "Y25EC047": {
+    "name": "Deepak Chowdary",
+    "dept": "ECE",
+    "regd": "Y25EC047",
+    "certificate": "certs/Y25EC047.pdf"
+  },
+  "Y24CM016": {
+    "name": "Gayatri.Balaga",
+    "dept": "CSM",
+    "regd": "Y24CM016",
+    "certificate": "certs/Y24CM016.pdf"
+  },
+  "Y24CM009": {
+    "name": "Dwaraka",
+    "dept": "CSM",
+    "regd": "Y24CM009",
+    "certificate": "certs/Y24CM009.pdf"
+  },
+  "JGXCNGNSFG": {
+    "name": "Hfcjfxhmnfx",
+    "dept": "CN",
+    "regd": "JGXCNGNSFG",
+    "certificate": "certs/JGXCNGNSFG.pdf"
+  },
+  "Y25CS080": {
+    "name": "Dhulipudi.Nikhil",
+    "dept": "CSE",
+    "regd": "Y25CS080",
+    "certificate": "certs/Y25CS080.pdf"
+  },
+  "Y24CM196": {
+    "name": "Karthika Yadala",
+    "dept": "CSM",
+    "regd": "Y24CM196",
+    "certificate": "certs/Y24CM196.pdf"
+  },
+  "Y23CM166": {
+    "name": "Tadikonda Mythri",
+    "dept": "CSM",
+    "regd": "Y23CM166",
+    "certificate": "certs/Y23CM166.pdf"
+  },
+  "Y25CS284": {
+    "name": "Pendyala Suvarna",
+    "dept": "CSE",
+    "regd": "Y25CS284",
+    "certificate": "certs/Y25CS284.pdf"
+  },
+  "Y24CS239": {
+    "name": "Nune Chris Vikas Babu",
+    "dept": "CSE",
+    "regd": "Y24CS239",
+    "certificate": "certs/Y24CS239.pdf"
+  },
+  "Y24CM135": {
+    "name": "Patnana Sri Harshini",
+    "dept": "CSM",
+    "regd": "Y24CM135",
+    "certificate": "certs/Y24CM135.pdf"
+  },
+  "Y23CM105": {
+    "name": "Merajothu Akhil Naik",
+    "dept": "CSM",
+    "regd": "Y23CM105",
+    "certificate": "certs/Y23CM105.pdf"
+  },
+  "Y23CS030": {
+    "name": "Chinni Jayanth",
+    "dept": "CSE",
+    "regd": "Y23CS030",
+    "certificate": "certs/Y23CS030.pdf"
+  },
+  "Y24IT079": {
+    "name": "Surya Lakkimsetti",
+    "dept": "IT",
+    "regd": "Y24IT079",
+    "certificate": "certs/Y24IT079.pdf"
+  },
+  "Y24CS040": {
+    "name": "Praneetha Reddy",
+    "dept": "CSE",
+    "regd": "Y24CS040",
+    "certificate": "certs/Y24CS040.pdf"
+  },
+  "Y24CO021": {
+    "name": "Jarapala Janith Kumar Naik",
+    "dept": "CSO",
+    "regd": "Y24CO021",
+    "certificate": "certs/Y24CO021.pdf"
+  },
+  "Y24CM080": {
+    "name": "Chandana Priya",
+    "dept": "CSM",
+    "regd": "Y24CM080",
+    "certificate": "certs/Y24CM080.pdf"
+  },
+  "Y24CM033": {
+    "name": "Jahnavi Chelluri",
+    "dept": "CSM",
+    "regd": "Y24CM033",
+    "certificate": "certs/Y24CM033.pdf"
+  },
+  "Y23CS119": {
+    "name": "N.Chaithanya",
+    "dept": "CSE",
+    "regd": "Y23CS119",
+    "certificate": "certs/Y23CS119.pdf"
+  },
+  "Y24CD170": {
+    "name": "Vinay Kumar Tamada",
+    "dept": "CSD",
+    "regd": "Y24CD170",
+    "certificate": "certs/Y24CD170.pdf"
+  },
+  "Y25CS394": {
+    "name": "Yemineni Rupasree",
+    "dept": "CSE",
+    "regd": "Y25CS394",
+    "certificate": "certs/Y25CS394.pdf"
+  },
+  "Y25CS210": {
+    "name": "Kavya Chandrakala",
+    "dept": "CSE",
+    "regd": "Y25CS210",
+    "certificate": "certs/Y25CS210.pdf"
+  },
+  "Y24CM134": {
+    "name": "P.Dinesh",
+    "dept": "CSM",
+    "regd": "Y24CM134",
+    "certificate": "certs/Y24CM134.pdf"
+  },
+  "Y24CS028": {
+    "name": "Bandi Mahidhar Reddy",
+    "dept": "CSE",
+    "regd": "Y24CS028",
+    "certificate": "certs/Y24CS028.pdf"
+  },
+  "Y23CS072": {
+    "name": "Kolli Himaraga Varshith",
+    "dept": "CSE",
+    "regd": "Y23CS072",
+    "certificate": "certs/Y23CS072.pdf"
+  },
+  "Y24CM046": {
+    "name": "Devarakonda Venkata Gopi Krishna",
+    "dept": "CSM",
+    "regd": "Y24CM046",
+    "certificate": "certs/Y24CM046.pdf"
+  },
+  "Y24CS147": {
+    "name": "Katikala Risheela",
+    "dept": "CSE",
+    "regd": "Y24CS147",
+    "certificate": "certs/Y24CS147.pdf"
+  },
+  "Y24CB035": {
+    "name": "Yasaswi Mandadapu",
+    "dept": "CSBS",
+    "regd": "Y24CB035",
+    "certificate": "certs/Y24CB035.pdf"
+  },
+  "Y24CS087": {
+    "name": "Gangisetti Naga Madhu",
+    "dept": "CSE",
+    "regd": "Y24CS087",
+    "certificate": "certs/Y24CS087.pdf"
+  },
+  "Y24CD147": {
+    "name": "Chaitanya Lakshmi Pulukuri",
+    "dept": "CSD",
+    "regd": "Y24CD147",
+    "certificate": "certs/Y24CD147.pdf"
+  },
+  "L25CS373": {
+    "name": "Amrutha Jagadeesh",
+    "dept": "CSE",
+    "regd": "L25CS373",
+    "certificate": "certs/L25CS373.pdf"
+  },
+  "Y24IT066": {
+    "name": "Kodemela Bala Sri Hari",
+    "dept": "IT",
+    "regd": "Y24IT066",
+    "certificate": "certs/Y24IT066.pdf"
+  },
+  "Y24CD136": {
+    "name": "Parupalli Deekshitha",
+    "dept": "CSD",
+    "regd": "Y24CD136",
+    "certificate": "certs/Y24CD136.pdf"
+  },
+  "Y24CM109": {
+    "name": "Manukonda Bhargavi",
+    "dept": "CSM",
+    "regd": "Y24CM109",
+    "certificate": "certs/Y24CM109.pdf"
+  },
+  "Y24CM188": {
+    "name": "V.Ushasri",
+    "dept": "CSM",
+    "regd": "Y24CM188",
+    "certificate": "certs/Y24CM188.pdf"
+  },
+  "Y24CM083": {
+    "name": "K.Mahi Raja Sree",
+    "dept": "CSM",
+    "regd": "Y24CM083",
+    "certificate": "certs/Y24CM083.pdf"
+  },
+  "Y24CM094": {
+    "name": "Lakshmi Sowmya Kondragunta",
+    "dept": "CSM",
+    "regd": "Y24CM094",
+    "certificate": "certs/Y24CM094.pdf"
+  },
+  "Y24CM183": {
+    "name": "Uppala Moksha Tapaswi",
+    "dept": "CSM",
+    "regd": "Y24CM183",
+    "certificate": "certs/Y24CM183.pdf"
+  },
+  "Y24CM058": {
+    "name": "G. Kowshika Siva Harini",
+    "dept": "CSM",
+    "regd": "Y24CM058",
+    "certificate": "certs/Y24CM058.pdf"
+  },
+  "Y24IT170": {
+    "name": "Vanama Sai Dhanush",
+    "dept": "IT",
+    "regd": "Y24IT170",
+    "certificate": "certs/Y24IT170.pdf"
+  },
+  "L25CM200": {
+    "name": "Basthati Dheeraj",
+    "dept": "CSM",
+    "regd": "L25CM200",
+    "certificate": "certs/L25CM200.pdf"
+  },
+  "L25CM201": {
+    "name": "Kiran Bhagam",
+    "dept": "CSM",
+    "regd": "L25CM201",
+    "certificate": "certs/L25CM201.pdf"
+  },
+  "Y25CS058": {
+    "name": "Jaswin Chidipothu",
+    "dept": "CSE",
+    "regd": "Y25CS058",
+    "certificate": "certs/Y25CS058.pdf"
+  },
+  "Y24CM061": {
+    "name": "Gogisetti Anusha",
+    "dept": "CSM",
+    "regd": "Y24CM061",
+    "certificate": "certs/Y24CM061.pdf"
+  },
+  "Y24CB031": {
+    "name": "Harshitha",
+    "dept": "CSBS",
+    "regd": "Y24CB031",
+    "certificate": "certs/Y24CB031.pdf"
+  },
+  "L25CS378": {
+    "name": "Arepalli Kavya Anajli",
+    "dept": "CSE",
+    "regd": "L25CS378",
+    "certificate": "certs/L25CS378.pdf"
+  },
+  "Y24CM023": {
+    "name": "Bhavanasi Uday Tharun Kumar",
+    "dept": "CSM",
+    "regd": "Y24CM023",
+    "certificate": "certs/Y24CM023.pdf"
+  },
+  "Y24CM007": {
+    "name": "A.Vijay Raghavendra",
+    "dept": "CSM",
+    "regd": "Y24CM007",
+    "certificate": "certs/Y24CM007.pdf"
+  },
+  "Y24CM037": {
+    "name": "Naga Vinitha Chitikila",
+    "dept": "CSM",
+    "regd": "Y24CM037",
+    "certificate": "certs/Y24CM037.pdf"
+  },
+  "Y24CM004": {
+    "name": "Pavan Kumar Akula",
+    "dept": "CSM",
+    "regd": "Y24CM004",
+    "certificate": "certs/Y24CM004.pdf"
+  },
+  "Y24CM059": {
+    "name": "Giddaluru Jaya Chandra",
+    "dept": "CSM",
+    "regd": "Y24CM059",
+    "certificate": "certs/Y24CM059.pdf"
+  },
+  "Y24CM005": {
+    "name": "Alahari Revanth Naidu",
+    "dept": "CSM",
+    "regd": "Y24CM005",
+    "certificate": "certs/Y24CM005.pdf"
+  },
+  "Y24CM006": {
+    "name": "Alapati Nagasai",
+    "dept": "CSM",
+    "regd": "Y24CM006",
+    "certificate": "certs/Y24CM006.pdf"
+  },
+  "Y24CM054": {
+    "name": "Sai Manoj Gajula",
+    "dept": "CSM",
+    "regd": "Y24CM054",
+    "certificate": "certs/Y24CM054.pdf"
+  },
+  "Y24CM108": {
+    "name": "Mangi Sashank Abhinay",
+    "dept": "CSM",
+    "regd": "Y24CM108",
+    "certificate": "certs/Y24CM108.pdf"
+  },
+  "L25CM210": {
+    "name": "Kunchala Abhilash",
+    "dept": "CSM",
+    "regd": "L25CM210",
+    "certificate": "certs/L25CM210.pdf"
+  },
+  "Y24CM114": {
+    "name": "Shalini",
+    "dept": "CSM",
+    "regd": "Y24CM114",
+    "certificate": "certs/Y24CM114.pdf"
+  },
+  "Y24CM087": {
+    "name": "Saran Gopi",
+    "dept": "CSM",
+    "regd": "Y24CM087",
+    "certificate": "certs/Y24CM087.pdf"
+  },
+  "Y24CM013": {
+    "name": "Arudra Venkata Subbarao",
+    "dept": "CSM",
+    "regd": "Y24CM013",
+    "certificate": "certs/Y24CM013.pdf"
+  },
+  "Y24CM041": {
+    "name": "Chokkakula Thanooj",
+    "dept": "CSM",
+    "regd": "Y24CM041",
+    "certificate": "certs/Y24CM041.pdf"
+  },
+  "Y24CM090": {
+    "name": "K.Charan Teja",
+    "dept": "CSM",
+    "regd": "Y24CM090",
+    "certificate": "certs/Y24CM090.pdf"
+  },
+  "Y24CM074": {
+    "name": "Jillepalli Sravanthi",
+    "dept": "CSM",
+    "regd": "Y24CM074",
+    "certificate": "certs/Y24CM074.pdf"
+  },
+  "Y24CM073": {
+    "name": "Javisetty Kaveri",
+    "dept": "CSM",
+    "regd": "Y24CM073",
+    "certificate": "certs/Y24CM073.pdf"
+  },
+  "L25CS379": {
+    "name": "Banavathu Tharun Kumar",
+    "dept": "CSE",
+    "regd": "L25CS379",
+    "certificate": "certs/L25CS379.pdf"
+  },
+  "Y24CM071": {
+    "name": "Jamili Vamsi",
+    "dept": "CSM",
+    "regd": "Y24CM071",
+    "certificate": "certs/Y24CM071.pdf"
+  },
+  "Y24IT175": {
+    "name": "Y.Gowtham Bala Harsha",
+    "dept": "IT",
+    "regd": "Y24IT175",
+    "certificate": "certs/Y24IT175.pdf"
+  },
+  "Y24CM116": {
+    "name": "M Harsha Teja",
+    "dept": "CSM",
+    "regd": "Y24CM116",
+    "certificate": "certs/Y24CM116.pdf"
+  },
+  "Y24CM091": {
+    "name": "Kolla Varshitha Chowdary",
+    "dept": "CSM",
+    "regd": "Y24CM091",
+    "certificate": "certs/Y24CM091.pdf"
+  },
+  "Y24IT147": {
+    "name": "S.Sai Akhilesh Reddy",
+    "dept": "IT",
+    "regd": "Y24IT147",
+    "certificate": "certs/Y24IT147.pdf"
+  },
+  "Y24CM120": {
+    "name": "Nandi Navya",
+    "dept": "CSM",
+    "regd": "Y24CM120",
+    "certificate": "certs/Y24CM120.pdf"
+  },
+  "Y24CM085": {
+    "name": "K Srujan",
+    "dept": "CSM",
+    "regd": "Y24CM085",
+    "certificate": "certs/Y24CM085.pdf"
+  },
+  "Y24CM148": {
+    "name": "Ponugupati Shanmukhanadh",
+    "dept": "CSM",
+    "regd": "Y24CM148",
+    "certificate": "certs/Y24CM148.pdf"
+  },
+  "Y24CM171": {
+    "name": "S.Bharath",
+    "dept": "CSM",
+    "regd": "Y24CM171",
+    "certificate": "certs/Y24CM171.pdf"
+  },
+  "Y24IT174": {
+    "name": "Yakkala Sai Vignesh",
+    "dept": "IT",
+    "regd": "Y24IT174",
+    "certificate": "certs/Y24IT174.pdf"
+  },
+  "Y24CS060": {
+    "name": "Yamini Madhumathi Chukka",
+    "dept": "CSE",
+    "regd": "Y24CS060",
+    "certificate": "certs/Y24CS060.pdf"
+  },
+  "Y24CB032": {
+    "name": "Lenka Hemanjali",
+    "dept": "CSBS",
+    "regd": "Y24CB032",
+    "certificate": "certs/Y24CB032.pdf"
+  },
+  "Y24CB060": {
+    "name": "V.Harshavardhan Karthik",
+    "dept": "CSBS",
+    "regd": "Y24CB060",
+    "certificate": "certs/Y24CB060.pdf"
+  },
+  "Y24CM095": {
+    "name": "Kondraju Vamsi Krishna",
+    "dept": "CSM",
+    "regd": "Y24CM095",
+    "certificate": "certs/Y24CM095.pdf"
+  },
+  "Y24CM070": {
+    "name": "Ippili Krishna Manohar",
+    "dept": "CSM",
+    "regd": "Y24CM070",
+    "certificate": "certs/Y24CM070.pdf"
+  },
+  "Y224CO011": {
+    "name": "Chakka Pavana Sai Sri Surya Karthik",
+    "dept": "CSO",
+    "regd": "Y224CO011",
+    "certificate": "certs/Y224CO011.pdf"
+  },
+  "Y24CM098": {
+    "name": "Kotha Renusree",
+    "dept": "CSM",
+    "regd": "Y24CM098",
+    "certificate": "certs/Y24CM098.pdf"
+  },
+  "Y24IT159": {
+    "name": "Samiullah Mohammed Syed",
+    "dept": "IT",
+    "regd": "Y24IT159",
+    "certificate": "certs/Y24IT159.pdf"
+  },
+  "Y24CS017": {
+    "name": "Vishnu Angati",
+    "dept": "CSE",
+    "regd": "Y24CS017",
+    "certificate": "certs/Y24CS017.pdf"
+  },
+  "Y24CM174": {
+    "name": "Talluri Nireekshana",
+    "dept": "CSM",
+    "regd": "Y24CM174",
+    "certificate": "certs/Y24CM174.pdf"
+  },
+  "Y24CM112": {
+    "name": "Mettu Pavithra",
+    "dept": "CSM",
+    "regd": "Y24CM112",
+    "certificate": "certs/Y24CM112.pdf"
+  },
+  "Y24CS023": {
+    "name": "Balawat Pushpendra Singh",
+    "dept": "CSE",
+    "regd": "Y24CS023",
+    "certificate": "certs/Y24CS023.pdf"
+  },
+  "Y25CM047": {
+    "name": "Diyya Nanda Koteswara Chowdary",
+    "dept": "CSM",
+    "regd": "Y25CM047",
+    "certificate": "certs/Y25CM047.pdf"
+  },
+  "Y24CM147": {
+    "name": "Ponnamprasanna",
+    "dept": "CSM",
+    "regd": "Y24CM147",
+    "certificate": "certs/Y24CM147.pdf"
+  },
+  "Y24CM101": {
+    "name": "Kysarla Lakshmi Prasanna",
+    "dept": "CSM",
+    "regd": "Y24CM101",
+    "certificate": "certs/Y24CM101.pdf"
+  },
+  "Y24IT158": {
+    "name": "Simhadri Chaithra Harshitha",
+    "dept": "IT",
+    "regd": "Y24IT158",
+    "certificate": "certs/Y24IT158.pdf"
+  },
+  "Y24IT168": {
+    "name": "Vaka Samyuktha",
+    "dept": "IT",
+    "regd": "Y24IT168",
+    "certificate": "certs/Y24IT168.pdf"
+  },
+  "Y24CD141": {
+    "name": "Yogendra Chowdary Ponnam",
+    "dept": "CSD",
+    "regd": "Y24CD141",
+    "certificate": "certs/Y24CD141.pdf"
+  },
+  "Y24CM078": {
+    "name": "Kakarla Hari Devi Jyothika",
+    "dept": "CSM",
+    "regd": "Y24CM078",
+    "certificate": "certs/Y24CM078.pdf"
+  },
+  "Y25CS332": {
+    "name": "Tariq Azeez Shaik",
+    "dept": "CSE",
+    "regd": "Y25CS332",
+    "certificate": "certs/Y25CS332.pdf"
+  },
+  "Y24CS012": {
+    "name": "Ambali Manikanta",
+    "dept": "CSE",
+    "regd": "Y24CS012",
+    "certificate": "certs/Y24CS012.pdf"
+  },
+  "Y24IT122": {
+    "name": "Patibandla Sailaja",
+    "dept": "IT",
+    "regd": "Y24IT122",
+    "certificate": "certs/Y24IT122.pdf"
+  },
+  "Y24CD180": {
+    "name": "Tirupathi Gagan",
+    "dept": "CSD",
+    "regd": "Y24CD180",
+    "certificate": "certs/Y24CD180.pdf"
+  },
+  "Y24IT171": {
+    "name": "Krishna",
+    "dept": "IT",
+    "regd": "Y24IT171",
+    "certificate": "certs/Y24IT171.pdf"
+  },
+  "Y24IT156": {
+    "name": "Tasveen",
+    "dept": "IT",
+    "regd": "Y24IT156",
+    "certificate": "certs/Y24IT156.pdf"
+  },
+  "Y24CM089": {
+    "name": "Pranathi Kola",
+    "dept": "CSM",
+    "regd": "Y24CM089",
+    "certificate": "certs/Y24CM089.pdf"
+  },
+  "Y24CB015": {
+    "name": "Ruthwika Doppalapudi",
+    "dept": "CSBS",
+    "regd": "Y24CB015",
+    "certificate": "certs/Y24CB015.pdf"
+  },
+  "Y24IT161": {
+    "name": "Pushkarini",
+    "dept": "IT",
+    "regd": "Y24IT161",
+    "certificate": "certs/Y24IT161.pdf"
+  },
+  "Y24IT167": {
+    "name": "Vajrala Haritha",
+    "dept": "IT",
+    "regd": "Y24IT167",
+    "certificate": "certs/Y24IT167.pdf"
+  },
+  "Y24CS047": {
+    "name": "B D V Naga Santhosh",
+    "dept": "CSE",
+    "regd": "Y24CS047",
+    "certificate": "certs/Y24CS047.pdf"
+  },
+  "Y24CD184": {
+    "name": "V.Santhi Raja",
+    "dept": "CSD",
+    "regd": "Y24CD184",
+    "certificate": "certs/Y24CD184.pdf"
+  },
+  "Y24IT134": {
+    "name": "Pullela Sumanaswi",
+    "dept": "IT",
+    "regd": "Y24IT134",
+    "certificate": "certs/Y24IT134.pdf"
+  },
+  "Y24CB019": {
+    "name": "Ganjanaboina Vyshnavi",
+    "dept": "CSBS",
+    "regd": "Y24CB019",
+    "certificate": "certs/Y24CB019.pdf"
+  },
+  "L25IT195": {
+    "name": "Sai Lakshmi Sahaja",
+    "dept": "IT",
+    "regd": "L25IT195",
+    "certificate": "certs/L25IT195.pdf"
+  },
+  "Y24CS005": {
+    "name": "Adil Shaik",
+    "dept": "CSE",
+    "regd": "Y24CS005",
+    "certificate": "certs/Y24CS005.pdf"
+  },
+  "L25IT202": {
+    "name": "Mallika Deepthi",
+    "dept": "IT",
+    "regd": "L25IT202",
+    "certificate": "certs/L25IT202.pdf"
+  },
+  "Y24CB020": {
+    "name": "Gogineni Tulja Bhavani",
+    "dept": "CSBS",
+    "regd": "Y24CB020",
+    "certificate": "certs/Y24CB020.pdf"
+  },
+  "Y24CB044": {
+    "name": "Pentela Divya Pavani",
+    "dept": "CSBS",
+    "regd": "Y24CB044",
+    "certificate": "certs/Y24CB044.pdf"
+  },
+  "L24CM209": {
+    "name": "Pamarthi Gowthamudu",
+    "dept": "CSM",
+    "regd": "L24CM209",
+    "certificate": "certs/L24CM209.pdf"
+  },
+  "Y23CM067": {
+    "name": "K Geeshpath",
+    "dept": "CSM",
+    "regd": "Y23CM067",
+    "certificate": "certs/Y23CM067.pdf"
+  },
+  "Y24CB029": {
+    "name": "Kandimalla Aswithasai",
+    "dept": "CSBS",
+    "regd": "Y24CB029",
+    "certificate": "certs/Y24CB029.pdf"
+  },
+  "Y24CB002": {
+    "name": "Akula Sombabu",
+    "dept": "CSBS",
+    "regd": "Y24CB002",
+    "certificate": "certs/Y24CB002.pdf"
+  },
+  "L25CB064": {
+    "name": "Dara Divya",
+    "dept": "CSBS",
+    "regd": "L25CB064",
+    "certificate": "certs/L25CB064.pdf"
+  },
+  "Y24CB027": {
+    "name": "K.Nikhitha",
+    "dept": "CSBS",
+    "regd": "Y24CB027",
+    "certificate": "certs/Y24CB027.pdf"
+  },
+  "Y24IT093": {
+    "name": "Mannava Parithosh",
+    "dept": "IT",
+    "regd": "Y24IT093",
+    "certificate": "certs/Y24IT093.pdf"
+  },
+  "Y24IT086": {
+    "name": "Jathin",
+    "dept": "IT",
+    "regd": "Y24IT086",
+    "certificate": "certs/Y24IT086.pdf"
+  },
+  "Y25CM114": {
+    "name": "Rishi Mallavarapu",
+    "dept": "CSM",
+    "regd": "Y25CM114",
+    "certificate": "certs/Y25CM114.pdf"
+  },
+  "Y25CM071": {
+    "name": "Jonnalagadda Lokesh Kumar",
+    "dept": "CSM",
+    "regd": "Y25CM071",
+    "certificate": "certs/Y25CM071.pdf"
+  },
+  "Y25CM093": {
+    "name": "Koduri Sai Kiran",
+    "dept": "CSM",
+    "regd": "Y25CM093",
+    "certificate": "certs/Y25CM093.pdf"
+  },
+  "Y25CM112": {
+    "name": "Maddineni.Meghana",
+    "dept": "CSM",
+    "regd": "Y25CM112",
+    "certificate": "certs/Y25CM112.pdf"
+  },
+  "Y25CM119": {
+    "name": "Nikhil Kumar Manumala",
+    "dept": "CSM",
+    "regd": "Y25CM119",
+    "certificate": "certs/Y25CM119.pdf"
+  },
+  "Y25CM110": {
+    "name": "Kurri.Navyasri",
+    "dept": "CSM",
+    "regd": "Y25CM110",
+    "certificate": "certs/Y25CM110.pdf"
+  },
+  "Y25CM128": {
+    "name": "Namineni Surya Prakash",
+    "dept": "CSM",
+    "regd": "Y25CM128",
+    "certificate": "certs/Y25CM128.pdf"
+  },
+  "Y25CM115": {
+    "name": "Mandalapu Raghavi Sai",
+    "dept": "CSM",
+    "regd": "Y25CM115",
+    "certificate": "certs/Y25CM115.pdf"
+  },
+  "Y23CS153": {
+    "name": "Santosh Bandarupalli",
+    "dept": "CSE",
+    "regd": "Y23CS153",
+    "certificate": "certs/Y23CS153.pdf"
+  },
+  "Y25CM089": {
+    "name": "Katumalla Selina Joys",
+    "dept": "CSM",
+    "regd": "Y25CM089",
+    "certificate": "certs/Y25CM089.pdf"
+  },
+  "Y25CM100": {
+    "name": "Korrapati Maokshagna",
+    "dept": "CSM",
+    "regd": "Y25CM100",
+    "certificate": "certs/Y25CM100.pdf"
+  },
+  "Y25CM117": {
+    "name": "Mannam.Archana",
+    "dept": "CSM",
+    "regd": "Y25CM117",
+    "certificate": "certs/Y25CM117.pdf"
+  },
+  "Y25CM081": {
+    "name": "Karanam Jahnavi",
+    "dept": "CSM",
+    "regd": "Y25CM081",
+    "certificate": "certs/Y25CM081.pdf"
+  },
+  "Y23CS020": {
+    "name": "Dilip Bodduluri",
+    "dept": "CSE",
+    "regd": "Y23CS020",
+    "certificate": "certs/Y23CS020.pdf"
+  },
+  "Y25CM067": {
+    "name": "J.Sai Kamali",
+    "dept": "CSM",
+    "regd": "Y25CM067",
+    "certificate": "certs/Y25CM067.pdf"
+  },
+  "Y25CM102": {
+    "name": "K.Hasini",
+    "dept": "CSM",
+    "regd": "Y25CM102",
+    "certificate": "certs/Y25CM102.pdf"
+  },
+  "Y25CM113": {
+    "name": "Mala.Amrutha",
+    "dept": "CSM",
+    "regd": "Y25CM113",
+    "certificate": "certs/Y25CM113.pdf"
+  },
+  "Y25CM085": {
+    "name": "Katragunta. Charitha",
+    "dept": "CSM",
+    "regd": "Y25CM085",
+    "certificate": "certs/Y25CM085.pdf"
+  },
+  "Y25CM101": {
+    "name": "Kota Lahari",
+    "dept": "CSM",
+    "regd": "Y25CM101",
+    "certificate": "certs/Y25CM101.pdf"
+  },
+  "Y25CM095": {
+    "name": "Kola Santhi",
+    "dept": "CSM",
+    "regd": "Y25CM095",
+    "certificate": "certs/Y25CM095.pdf"
+  },
+  "Y25CM077": {
+    "name": "Kalluri Vasudha",
+    "dept": "CSM",
+    "regd": "Y25CM077",
+    "certificate": "certs/Y25CM077.pdf"
+  },
+  "Y25CM132": {
+    "name": "Jayanthreddy",
+    "dept": "CSM",
+    "regd": "Y25CM132",
+    "certificate": "certs/Y25CM132.pdf"
+  },
+  "Y25CM069": {
+    "name": "Jampani Vishal",
+    "dept": "CSM",
+    "regd": "Y25CM069",
+    "certificate": "certs/Y25CM069.pdf"
+  },
+  "Y23CS176": {
+    "name": "Hemani Thokala",
+    "dept": "CSE",
+    "regd": "Y23CS176",
+    "certificate": "certs/Y23CS176.pdf"
+  },
+  "Y25CM107": {
+    "name": "K.Pradeep",
+    "dept": "CSM",
+    "regd": "Y25CM107",
+    "certificate": "certs/Y25CM107.pdf"
+  },
+  "Y25CM121": {
+    "name": "Meesala Ganesh",
+    "dept": "CSM",
+    "regd": "Y25CM121",
+    "certificate": "certs/Y25CM121.pdf"
+  },
+  "Y25CM106": {
+    "name": "Narendra Kumbha",
+    "dept": "CSM",
+    "regd": "Y25CM106",
+    "certificate": "certs/Y25CM106.pdf"
+  },
+  "Y25CM083": {
+    "name": "Karumuru Hemanth Reddy",
+    "dept": "CSM",
+    "regd": "Y25CM083",
+    "certificate": "certs/Y25CM083.pdf"
+  },
+  "9949388483": {
+    "name": "Maddi Lakshmi Pujitha",
+    "dept": "93",
+    "regd": "9949388483",
+    "certificate": "certs/9949388483.pdf"
+  },
+  "Y25CM084": {
+    "name": "Kasireddy Dinesh Reddy",
+    "dept": "CSM",
+    "regd": "Y25CM084",
+    "certificate": "certs/Y25CM084.pdf"
+  },
+  "Y25CM072": {
+    "name": "Juvvi Gopi Chand",
+    "dept": "CSM",
+    "regd": "Y25CM072",
+    "certificate": "certs/Y25CM072.pdf"
+  },
+  "Y25CM096": {
+    "name": "Asrit Kolla",
+    "dept": "CSM",
+    "regd": "Y25CM096",
+    "certificate": "certs/Y25CM096.pdf"
+  },
+  "Y25CM135": {
+    "name": "Pallela Venkata Srinivas",
+    "dept": "CSM",
+    "regd": "Y25CM135",
+    "certificate": "certs/Y25CM135.pdf"
+  },
+  "Y23CS018": {
+    "name": "Bethapudi Bhaskar Siva Sai Prasad",
+    "dept": "CSE",
+    "regd": "Y23CS018",
+    "certificate": "certs/Y23CS018.pdf"
+  },
+  "Y23CM169": {
+    "name": "Tammana Eswara Srija",
+    "dept": "CSM",
+    "regd": "Y23CM169",
+    "certificate": "certs/Y23CM169.pdf"
+  },
+  "Y24CS014": {
+    "name": "Ambati Vasavi",
+    "dept": "CSE",
+    "regd": "Y24CS014",
+    "certificate": "certs/Y24CS014.pdf"
+  },
+  "Y23CS103": {
+    "name": "M.Swathi",
+    "dept": "CSE",
+    "regd": "Y23CS103",
+    "certificate": "certs/Y23CS103.pdf"
+  },
+  "Y23CM085": {
+    "name": "Kommineni Prasatya Syam",
+    "dept": "CSM",
+    "regd": "Y23CM085",
+    "certificate": "certs/Y23CM085.pdf"
+  },
+  "L24CM207": {
+    "name": "Padala Dohith Reddy",
+    "dept": "CSM",
+    "regd": "L24CM207",
+    "certificate": "certs/L24CM207.pdf"
+  },
+  "Y24CS030": {
+    "name": "Bellam Pavani",
+    "dept": "CSE",
+    "regd": "Y24CS030",
+    "certificate": "certs/Y24CS030.pdf"
+  },
+  "Y24CS036": {
+    "name": "Bobba Pallavi",
+    "dept": "CSE",
+    "regd": "Y24CS036",
+    "certificate": "certs/Y24CS036.pdf"
+  },
+  "Y23CM006": {
+    "name": "A. Amulya",
+    "dept": "CSM",
+    "regd": "Y23CM006",
+    "certificate": "certs/Y23CM006.pdf"
+  },
+  "Y23CS192": {
+    "name": "Vuriti Vijayendra",
+    "dept": "CSE",
+    "regd": "Y23CS192",
+    "certificate": "certs/Y23CS192.pdf"
+  },
+  "Y23CS147": {
+    "name": "Rasamsetty Mounika",
+    "dept": "CSE",
+    "regd": "Y23CS147",
+    "certificate": "certs/Y23CS147.pdf"
+  },
+  "Y23CS146": {
+    "name": "Sravya Rachumallu",
+    "dept": "CSE",
+    "regd": "Y23CS146",
+    "certificate": "certs/Y23CS146.pdf"
+  },
+  "L24CO067": {
+    "name": "Anurothu Teja Kumar",
+    "dept": "CSO",
+    "regd": "L24CO067",
+    "certificate": "certs/L24CO067.pdf"
+  },
+  "Y23CS080": {
+    "name": "Sumukh",
+    "dept": "CSE",
+    "regd": "Y23CS080",
+    "certificate": "certs/Y23CS080.pdf"
+  },
+  "Y24CM175": {
+    "name": "Talluri Pavan Kumar",
+    "dept": "CSM",
+    "regd": "Y24CM175",
+    "certificate": "certs/Y24CM175.pdf"
+  },
+  "Y23CS122": {
+    "name": "Sri Bhargav",
+    "dept": "CSE",
+    "regd": "Y23CS122",
+    "certificate": "certs/Y23CS122.pdf"
+  },
+  "Y24CM149": {
+    "name": "Pulikonda Giridhara Chary",
+    "dept": "CSM",
+    "regd": "Y24CM149",
+    "certificate": "certs/Y24CM149.pdf"
+  },
+  "Y24CM191": {
+    "name": "Vangara Lokesh Naga Venkata Sai",
+    "dept": "CSM",
+    "regd": "Y24CM191",
+    "certificate": "certs/Y24CM191.pdf"
+  },
+  "Y24CM065": {
+    "name": "Gummadi Jaswanth",
+    "dept": "CSM",
+    "regd": "Y24CM065",
+    "certificate": "certs/Y24CM065.pdf"
+  },
+  "Y23CS127": {
+    "name": "Pranathi Palchuri",
+    "dept": "CSE",
+    "regd": "Y23CS127",
+    "certificate": "certs/Y23CS127.pdf"
+  },
+  "Y23CS075": {
+    "name": "Kongara Sri Varshitha",
+    "dept": "CSE",
+    "regd": "Y23CS075",
+    "certificate": "certs/Y23CS075.pdf"
+  },
+  "L24CS203": {
+    "name": "Ippili Sahitya",
+    "dept": "CSE",
+    "regd": "L24CS203",
+    "certificate": "certs/L24CS203.pdf"
+  },
+  "Y23CS101": {
+    "name": "Mareedu Mohankrishna",
+    "dept": "CSE",
+    "regd": "Y23CS101",
+    "certificate": "certs/Y23CS101.pdf"
+  },
+  "Y24CM063": {
+    "name": "Charan Teja",
+    "dept": "CSM",
+    "regd": "Y24CM063",
+    "certificate": "certs/Y24CM063.pdf"
+  },
+  "Y24CM133": {
+    "name": "Pasam Bhanu Narendhara Reddy",
+    "dept": "CSM",
+    "regd": "Y24CM133",
+    "certificate": "certs/Y24CM133.pdf"
+  },
+  "Y23CS128": {
+    "name": "Deeksha Pallala",
+    "dept": "CSE",
+    "regd": "Y23CS128",
+    "certificate": "certs/Y23CS128.pdf"
+  },
+  "Y23CS132": {
+    "name": "Pasupuleti Sravani",
+    "dept": "CSE",
+    "regd": "Y23CS132",
+    "certificate": "certs/Y23CS132.pdf"
+  },
+  "Y24CM011": {
+    "name": "Kotireddy Anikalla",
+    "dept": "CSM",
+    "regd": "Y24CM011",
+    "certificate": "certs/Y24CM011.pdf"
+  },
+  "Y23CS071": {
+    "name": "Kokkiligadda Hari Kishore",
+    "dept": "CSE",
+    "regd": "Y23CS071",
+    "certificate": "certs/Y23CS071.pdf"
+  },
+  "Y23CS087": {
+    "name": "Jayadeep Lokavarapu",
+    "dept": "CSE",
+    "regd": "Y23CS087",
+    "certificate": "certs/Y23CS087.pdf"
+  },
+  "Y23CS092": {
+    "name": "Vidhatri",
+    "dept": "CSE",
+    "regd": "Y23CS092",
+    "certificate": "certs/Y23CS092.pdf"
+  },
+  "Y24CM195": {
+    "name": "Virupaksham Sasidhar Raju",
+    "dept": "CSM",
+    "regd": "Y24CM195",
+    "certificate": "certs/Y24CM195.pdf"
+  },
+  "L24CS217": {
+    "name": "Tunuguntla Jaya Raj Kumar",
+    "dept": "CSE",
+    "regd": "L24CS217",
+    "certificate": "certs/L24CS217.pdf"
+  },
+  "Y23CS056": {
+    "name": "G.Ratna",
+    "dept": "CSE",
+    "regd": "Y23CS056",
+    "certificate": "certs/Y23CS056.pdf"
+  },
+  "Y23CM039": {
+    "name": "Trinadh",
+    "dept": "CSM",
+    "regd": "Y23CM039",
+    "certificate": "certs/Y23CM039.pdf"
+  },
+  "Y23CS055": {
+    "name": "Gvs Pranavi",
+    "dept": "CSE",
+    "regd": "Y23CS055",
+    "certificate": "certs/Y23CS055.pdf"
+  },
+  "Y23CS003": {
+    "name": "Alapati Sai Sri Rekha Chowdary",
+    "dept": "CSE",
+    "regd": "Y23CS003",
+    "certificate": "certs/Y23CS003.pdf"
+  },
+  "L24CS204": {
+    "name": "Javvaji Venkateswarlu",
+    "dept": "CSE",
+    "regd": "L24CS204",
+    "certificate": "certs/L24CS204.pdf"
+  },
+  "Y23CM079": {
+    "name": "Kenguva Kalki Tarun",
+    "dept": "CSM",
+    "regd": "Y23CM079",
+    "certificate": "certs/Y23CM079.pdf"
+  },
+  "Y23CM025": {
+    "name": "Gayathri Challagundla",
+    "dept": "CSM",
+    "regd": "Y23CM025",
+    "certificate": "certs/Y23CM025.pdf"
+  },
+  "Y23CM097": {
+    "name": "Anil Kumar Maganti",
+    "dept": "CSM",
+    "regd": "Y23CM097",
+    "certificate": "certs/Y23CM097.pdf"
+  },
+  "Y23CM026": {
+    "name": "Chava Sri Geethika",
+    "dept": "CSM",
+    "regd": "Y23CM026",
+    "certificate": "certs/Y23CM026.pdf"
+  },
+  "Y23CM073": {
+    "name": "K.Devendra Nadh",
+    "dept": "CSM",
+    "regd": "Y23CM073",
+    "certificate": "certs/Y23CM073.pdf"
+  },
+  "Y23CM180": {
+    "name": "Vadlamudi Reshma Chowdary",
+    "dept": "CSM",
+    "regd": "Y23CM180",
+    "certificate": "certs/Y23CM180.pdf"
+  },
+  "Y24CM192": {
+    "name": "Vattivella Bala Rangaiah",
+    "dept": "CSM",
+    "regd": "Y24CM192",
+    "certificate": "certs/Y24CM192.pdf"
+  },
+  "Y23CM093": {
+    "name": "Lavu Keerthi",
+    "dept": "CSM",
+    "regd": "Y23CM093",
+    "certificate": "certs/Y23CM093.pdf"
+  },
+  "Y23CM042": {
+    "name": "Gaddam Madhu",
+    "dept": "CSM",
+    "regd": "Y23CM042",
+    "certificate": "certs/Y23CM042.pdf"
+  },
+  "Y23CM104": {
+    "name": "Meda Naga Lakshmi",
+    "dept": "CSM",
+    "regd": "Y23CM104",
+    "certificate": "certs/Y23CM104.pdf"
+  },
+  "Y23CM129": {
+    "name": "Parimi Bala Bhargavi",
+    "dept": "CSM",
+    "regd": "Y23CM129",
+    "certificate": "certs/Y23CM129.pdf"
+  },
+  "Y24CM158": {
+    "name": "Saradhi Harshith",
+    "dept": "CSM",
+    "regd": "Y24CM158",
+    "certificate": "certs/Y24CM158.pdf"
+  },
+  "Y24CM166": {
+    "name": "Shaik.Jahena",
+    "dept": "CSM",
+    "regd": "Y24CM166",
+    "certificate": "certs/Y24CM166.pdf"
+  },
+  "Y23CM151": {
+    "name": "Sagineedu Lahari",
+    "dept": "CSM",
+    "regd": "Y23CM151",
+    "certificate": "certs/Y23CM151.pdf"
+  },
+  "Y24CM154": {
+    "name": "Sammeta Joshitha",
+    "dept": "CSM",
+    "regd": "Y24CM154",
+    "certificate": "certs/Y24CM154.pdf"
+  },
+  "Y24CM150": {
+    "name": "Rahul Naik Ramavathu",
+    "dept": "CSM",
+    "regd": "Y24CM150",
+    "certificate": "certs/Y24CM150.pdf"
+  },
+  "Y24CM178": {
+    "name": "Thanikonda Karthik",
+    "dept": "CSM",
+    "regd": "Y24CM178",
+    "certificate": "certs/Y24CM178.pdf"
+  },
+  "Y24CM185": {
+    "name": "Uyyala Saranya",
+    "dept": "CSM",
+    "regd": "Y24CM185",
+    "certificate": "certs/Y24CM185.pdf"
+  },
+  "Y24CM187": {
+    "name": "Vajja.Hema Sri Sai",
+    "dept": "CSM",
+    "regd": "Y24CM187",
+    "certificate": "certs/Y24CM187.pdf"
+  },
+  "Y24CM156": {
+    "name": "Sapram Vamsi Kumar",
+    "dept": "CSM",
+    "regd": "Y24CM156",
+    "certificate": "certs/Y24CM156.pdf"
+  },
+  "Y23CM046": {
+    "name": "Gangidevi Bilva Poojitha",
+    "dept": "CSM",
+    "regd": "Y23CM046",
+    "certificate": "certs/Y23CM046.pdf"
+  },
+  "Y24CM198": {
+    "name": "Yaswanth Dumpala",
+    "dept": "CSM",
+    "regd": "Y24CM198",
+    "certificate": "certs/Y24CM198.pdf"
+  },
+  "9653410543": {
+    "name": "Podila Gayathri",
+    "dept": "34",
+    "regd": "9653410543",
+    "certificate": "certs/9653410543.pdf"
+  },
+  "Y23CM007": {
+    "name": "Sushmitha Ananthaneni",
+    "dept": "CSM",
+    "regd": "Y23CM007",
+    "certificate": "certs/Y23CM007.pdf"
+  },
+  "L25CM214": {
+    "name": "Shaik Neeha",
+    "dept": "CSM",
+    "regd": "L25CM214",
+    "certificate": "certs/L25CM214.pdf"
+  },
+  "Y24CM159": {
+    "name": "Saripalli Jeevan Raco",
+    "dept": "CSM",
+    "regd": "Y24CM159",
+    "certificate": "certs/Y24CM159.pdf"
+  },
+  "L25CM215": {
+    "name": "Tata Kavya",
+    "dept": "CSM",
+    "regd": "L25CM215",
+    "certificate": "certs/L25CM215.pdf"
+  },
+  "Y23CM111": {
+    "name": "M.Poojith Babu",
+    "dept": "CSM",
+    "regd": "Y23CM111",
+    "certificate": "certs/Y23CM111.pdf"
+  },
+  "Y24CD088": {
+    "name": "Vaishnavi K",
+    "dept": "CSD",
+    "regd": "Y24CD088",
+    "certificate": "certs/Y24CD088.pdf"
+  },
+  "Y24CM184": {
+    "name": "Usurupati Jaswar Babu",
+    "dept": "CSM",
+    "regd": "Y24CM184",
+    "certificate": "certs/Y24CM184.pdf"
+  },
+  "Y24CM172": {
+    "name": "Sudanagunta Gowri Jagadeesh",
+    "dept": "CSM",
+    "regd": "Y24CM172",
+    "certificate": "certs/Y24CM172.pdf"
+  },
+  "Y23CS102": {
+    "name": "Maridi Chaithanya Srihitha",
+    "dept": "CSE",
+    "regd": "Y23CS102",
+    "certificate": "certs/Y23CS102.pdf"
+  },
+  "Y24CM194": {
+    "name": "Vennapusa Siva Ramakrishna Reddy",
+    "dept": "CSM",
+    "regd": "Y24CM194",
+    "certificate": "certs/Y24CM194.pdf"
+  },
+  "Y23CS085": {
+    "name": "Kurapati Spurthi",
+    "dept": "CSE",
+    "regd": "Y23CS085",
+    "certificate": "certs/Y23CS085.pdf"
+  },
+  "Y25CM151": {
+    "name": "Punati Pavansai",
+    "dept": "CSM",
+    "regd": "Y25CM151",
+    "certificate": "certs/Y25CM151.pdf"
+  },
+  "Y25CM189": {
+    "name": "Vemula Jayasri",
+    "dept": "CSM",
+    "regd": "Y25CM189",
+    "certificate": "certs/Y25CM189.pdf"
+  },
+  "Y24CM157": {
+    "name": "Sara Sateesh",
+    "dept": "CSM",
+    "regd": "Y24CM157",
+    "certificate": "certs/Y24CM157.pdf"
+  },
+  "Y25CM194": {
+    "name": "Yandrapalli Deepika",
+    "dept": "CSM",
+    "regd": "Y25CM194",
+    "certificate": "certs/Y25CM194.pdf"
+  },
+  "Y25CM136": {
+    "name": "Bhanu",
+    "dept": "CSM",
+    "regd": "Y25CM136",
+    "certificate": "certs/Y25CM136.pdf"
+  },
+  "Y25CM169": {
+    "name": "Khaja",
+    "dept": "CSM",
+    "regd": "Y25CM169",
+    "certificate": "certs/Y25CM169.pdf"
+  },
+  "Y25CM162": {
+    "name": "Shaik Arshiya",
+    "dept": "CSM",
+    "regd": "Y25CM162",
+    "certificate": "certs/Y25CM162.pdf"
+  },
+  "Y25CM174": {
+    "name": "Sk.Wasima Kousar",
+    "dept": "CSM",
+    "regd": "Y25CM174",
+    "certificate": "certs/Y25CM174.pdf"
+  },
+  "Y25CM167": {
+    "name": "Shaik Ishak",
+    "dept": "CSM",
+    "regd": "Y25CM167",
+    "certificate": "certs/Y25CM167.pdf"
+  },
+  "Y25CM155": {
+    "name": "Leela Akshatha Ravavarapu",
+    "dept": "CSM",
+    "regd": "Y25CM155",
+    "certificate": "certs/Y25CM155.pdf"
+  },
+  "Y25CM159": {
+    "name": "Naga Supriya",
+    "dept": "CSM",
+    "regd": "Y25CM159",
+    "certificate": "certs/Y25CM159.pdf"
+  },
+  "Y25CM176": {
+    "name": "Somepalli Divya",
+    "dept": "CSM",
+    "regd": "Y25CM176",
+    "certificate": "certs/Y25CM176.pdf"
+  },
+  "Y25CM142": {
+    "name": "Harshitha Pavuluri",
+    "dept": "CSM",
+    "regd": "Y25CM142",
+    "certificate": "certs/Y25CM142.pdf"
+  },
+  "Y25CM193": {
+    "name": "Vuyyuru Yaswanth Siva Naga Manohar",
+    "dept": "CSM",
+    "regd": "Y25CM193",
+    "certificate": "certs/Y25CM193.pdf"
+  },
+  "Y25CM165": {
+    "name": "Shaik Gouse Ahamad",
+    "dept": "CSM",
+    "regd": "Y25CM165",
+    "certificate": "certs/Y25CM165.pdf"
+  },
+  "Y25CM175": {
+    "name": "Srujana .Siripireddy",
+    "dept": "CSM",
+    "regd": "Y25CM175",
+    "certificate": "certs/Y25CM175.pdf"
+  },
+  "Y25CM138": {
+    "name": "Parlapadu Guru Jyotshna",
+    "dept": "CSM",
+    "regd": "Y25CM138",
+    "certificate": "certs/Y25CM138.pdf"
+  },
+  "Y25CM172": {
+    "name": "Shaik Sadia Sultana",
+    "dept": "CSM",
+    "regd": "Y25CM172",
+    "certificate": "certs/Y25CM172.pdf"
+  },
+  "Y25CM173": {
+    "name": "Shaik Sadiya",
+    "dept": "CSM",
+    "regd": "Y25CM173",
+    "certificate": "certs/Y25CM173.pdf"
+  },
+  "Y24CM143": {
+    "name": "Polisetti Neeraja",
+    "dept": "CSM",
+    "regd": "Y24CM143",
+    "certificate": "certs/Y24CM143.pdf"
+  },
+  "Y25CM133": {
+    "name": "Pagala Uma Maheswari",
+    "dept": "CSM",
+    "regd": "Y25CM133",
+    "certificate": "certs/Y25CM133.pdf"
+  },
+  "Y24CM056": {
+    "name": "Viswa Harshath.Ganga",
+    "dept": "CSM",
+    "regd": "Y24CM056",
+    "certificate": "certs/Y24CM056.pdf"
+  },
+  "Y24CM062": {
+    "name": "Gottem Sri Koushik",
+    "dept": "CSM",
+    "regd": "Y24CM062",
+    "certificate": "certs/Y24CM062.pdf"
+  },
+  "Y24CM039": {
+    "name": "Chitteti Rakesh",
+    "dept": "CSM",
+    "regd": "Y24CM039",
+    "certificate": "certs/Y24CM039.pdf"
+  },
+  "Y24CO043": {
+    "name": "Ponugumati Aasritha",
+    "dept": "CSO",
+    "regd": "Y24CO043",
+    "certificate": "certs/Y24CO043.pdf"
+  },
+  "Y24CO053": {
+    "name": "Tandra Sridevi Kalyani",
+    "dept": "CSO",
+    "regd": "Y24CO053",
+    "certificate": "certs/Y24CO053.pdf"
+  },
+  "L25CM199": {
+    "name": "Ankala Swapna",
+    "dept": "CSM",
+    "regd": "L25CM199",
+    "certificate": "certs/L25CM199.pdf"
+  },
+  "Y24CD095": {
+    "name": "Preethi Kolluri",
+    "dept": "CSD",
+    "regd": "Y24CD095",
+    "certificate": "certs/Y24CD095.pdf"
+  },
+  "Y25CS214": {
+    "name": "Masimukku Yaswanth",
+    "dept": "CSE",
+    "regd": "Y25CS214",
+    "certificate": "certs/Y25CS214.pdf"
+  },
+  "Y25CS235": {
+    "name": "Murikipudi Deepak",
+    "dept": "CSE",
+    "regd": "Y25CS235",
+    "certificate": "certs/Y25CS235.pdf"
+  },
+  "Y25CS252": {
+    "name": "Nandigama Anand",
+    "dept": "CSE",
+    "regd": "Y25CS252",
+    "certificate": "certs/Y25CS252.pdf"
+  },
+  "Y25CS242": {
+    "name": "Nadigatla Sai Ganesh",
+    "dept": "CSE",
+    "regd": "Y25CS242",
+    "certificate": "certs/Y25CS242.pdf"
+  },
+  "Y25CS261": {
+    "name": "Oleti Lakshmi Narayan",
+    "dept": "CSE",
+    "regd": "Y25CS261",
+    "certificate": "certs/Y25CS261.pdf"
+  },
+  "Y25CS238": {
+    "name": "Mutta.Bharath Mahendra Varma",
+    "dept": "CSE",
+    "regd": "Y25CS238",
+    "certificate": "certs/Y25CS238.pdf"
+  },
+  "Y25CS228": {
+    "name": "Muddada Naveen Kumar",
+    "dept": "CSE",
+    "regd": "Y25CS228",
+    "certificate": "certs/Y25CS228.pdf"
+  },
+  "Y25CS237": {
+    "name": "Musuku Jayasurya",
+    "dept": "CSE",
+    "regd": "Y25CS237",
+    "certificate": "certs/Y25CS237.pdf"
+  },
+  "L25CS391": {
+    "name": "Gedda Surya Prakash",
+    "dept": "CSE",
+    "regd": "L25CS391",
+    "certificate": "certs/L25CS391.pdf"
+  },
+  "Y24CD178": {
+    "name": "T.Sri Keerthi",
+    "dept": "CSD",
+    "regd": "Y24CD178",
+    "certificate": "certs/Y24CD178.pdf"
+  },
+  "Y25CM015": {
+    "name": "Bathula Parthiv",
+    "dept": "CSM",
+    "regd": "Y25CM015",
+    "certificate": "certs/Y25CM015.pdf"
+  },
+  "Y25CM026": {
+    "name": "Reddy Joshita",
+    "dept": "CSM",
+    "regd": "Y25CM026",
+    "certificate": "certs/Y25CM026.pdf"
+  },
+  "Y25CM038": {
+    "name": "Vamsi",
+    "dept": "CSM",
+    "regd": "Y25CM038",
+    "certificate": "certs/Y25CM038.pdf"
+  },
+  "Y25CM023": {
+    "name": "Akshay Bokka",
+    "dept": "CSM",
+    "regd": "Y25CM023",
+    "certificate": "certs/Y25CM023.pdf"
+  },
+  "Y25CM007": {
+    "name": "A Meenakshi",
+    "dept": "CSM",
+    "regd": "Y25CM007",
+    "certificate": "certs/Y25CM007.pdf"
+  },
+  "Y25CM046": {
+    "name": "Dhandu Sarishma",
+    "dept": "CSM",
+    "regd": "Y25CM046",
+    "certificate": "certs/Y25CM046.pdf"
+  },
+  "Y25CM056": {
+    "name": "Sai Pranathi",
+    "dept": "CSM",
+    "regd": "Y25CM056",
+    "certificate": "certs/Y25CM056.pdf"
+  },
+  "Y25CM008": {
+    "name": "Madhan Mohan",
+    "dept": "CSM",
+    "regd": "Y25CM008",
+    "certificate": "certs/Y25CM008.pdf"
+  },
+  "Y25CM058": {
+    "name": "Gorrupotu Lochan Laxmi Prasad",
+    "dept": "CSM",
+    "regd": "Y25CM058",
+    "certificate": "certs/Y25CM058.pdf"
+  },
+  "Y25CM027": {
+    "name": "C.Uday Sai",
+    "dept": "CSM",
+    "regd": "Y25CM027",
+    "certificate": "certs/Y25CM027.pdf"
+  },
+  "Y25CM035": {
+    "name": "Chinthalapudi Gopichand",
+    "dept": "CSM",
+    "regd": "Y25CM035",
+    "certificate": "certs/Y25CM035.pdf"
+  },
+  "Y25CM032": {
+    "name": "Cherukuri.Vasu Babu",
+    "dept": "CSM",
+    "regd": "Y25CM032",
+    "certificate": "certs/Y25CM032.pdf"
+  },
+  "Y25CM013": {
+    "name": "Dheeraj Siddardha",
+    "dept": "CSM",
+    "regd": "Y25CM013",
+    "certificate": "certs/Y25CM013.pdf"
+  },
+  "Y25CM020": {
+    "name": "Bhyri Durga Praneeth",
+    "dept": "CSM",
+    "regd": "Y25CM020",
+    "certificate": "certs/Y25CM020.pdf"
+  },
+  "Y25CM016": {
+    "name": "Battena Amulya",
+    "dept": "CSM",
+    "regd": "Y25CM016",
+    "certificate": "certs/Y25CM016.pdf"
+  },
+  "Y25CM057": {
+    "name": "Vasantha Goduguluri",
+    "dept": "CSM",
+    "regd": "Y25CM057",
+    "certificate": "certs/Y25CM057.pdf"
+  },
+  "Y25CM010": {
+    "name": "Bammidi Hari Prasad",
+    "dept": "CSM",
+    "regd": "Y25CM010",
+    "certificate": "certs/Y25CM010.pdf"
+  },
+  "Y25CM022": {
+    "name": "Bharani Boddu",
+    "dept": "CSM",
+    "regd": "Y25CM022",
+    "certificate": "certs/Y25CM022.pdf"
+  },
+  "Y25CM065": {
+    "name": "Mahesh Jaagabathina",
+    "dept": "CSM",
+    "regd": "Y25CM065",
+    "certificate": "certs/Y25CM065.pdf"
+  },
+  "Y25CM052": {
+    "name": "G.Likhitha Alekya",
+    "dept": "CSM",
+    "regd": "Y25CM052",
+    "certificate": "certs/Y25CM052.pdf"
+  },
+  "Y25CM003": {
+    "name": "Lasya Priya Amarthaluri",
+    "dept": "CSM",
+    "regd": "Y25CM003",
+    "certificate": "certs/Y25CM003.pdf"
+  },
+  "Y25CM053": {
+    "name": "Ganji Nikhila",
+    "dept": "CSM",
+    "regd": "Y25CM053",
+    "certificate": "certs/Y25CM053.pdf"
+  },
+  "Y25CM044": {
+    "name": "Neelima",
+    "dept": "CSM",
+    "regd": "Y25CM044",
+    "certificate": "certs/Y25CM044.pdf"
+  },
+  "Y25CM028": {
+    "name": "Chennu Brahmaji",
+    "dept": "CSM",
+    "regd": "Y25CM028",
+    "certificate": "certs/Y25CM028.pdf"
+  },
+  "Y25CM051": {
+    "name": "Rakesh",
+    "dept": "CSM",
+    "regd": "Y25CM051",
+    "certificate": "certs/Y25CM051.pdf"
+  },
+  "Y25CM019": {
+    "name": "Bhima Venkata Karthik",
+    "dept": "CSM",
+    "regd": "Y25CM019",
+    "certificate": "certs/Y25CM019.pdf"
+  },
+  "Y25CM063": {
+    "name": "Yashitha Sri",
+    "dept": "CSM",
+    "regd": "Y25CM063",
+    "certificate": "certs/Y25CM063.pdf"
+  },
+  "L25CM205": {
+    "name": "Rohith Kumar Yadav",
+    "dept": "CSM",
+    "regd": "L25CM205",
+    "certificate": "certs/L25CM205.pdf"
+  }
+}
