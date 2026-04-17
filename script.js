@@ -1,4 +1,4 @@
-const DATA_URL = "data.json";
+const DATA_URL = "neurix_data.json";
 const CERTIFICATE_BASE = "";
 
 const form = document.getElementById("certificate-form");
